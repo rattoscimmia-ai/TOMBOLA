@@ -19,3 +19,7 @@ La pagina PDF a colori, una sua conversione simulata in scala di grigi e gli scr
 - [ ] Verificare il conteggio fogli e una pagina finale incompleta; se utile stampare a colori o in scala di grigi.
 - [ ] Aprire il tabellone, controllare che il testo di connessione non sia visibile e il pulsante fullscreen sia presente.
 - [ ] Entrare in fullscreen, verificare che il pulsante scompaia, uscire con ESC e verificare che riappaia.
+
+## Approvazione dell'utente
+
+L'utente ha comunicato che le quattro rifiniture GFX-01, GFX-02, UI-01 e UI-02 funzionano come richiesto e ha approvato il risultato grafico e funzionale complessivo. Ha autorizzato merge e release stabile v1.0.0. La comunicazione non specifica se abbia eseguito stampa fisica, proiezione o prova offline dell'ultima build: non si attribuisce un esito a queste singole prove.

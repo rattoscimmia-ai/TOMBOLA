@@ -79,3 +79,7 @@ La riservatezza precedente è superata per gli ID delle sole cartelle assegnatar
 ## Rifiniture successive al collaudo finale
 
 La stampa passa a tre cartelle A4 verticali, in una colonna a tutta larghezza; la serie matematica rimane di sei cartelle. Il messaggio pubblico di connessione riuscita è nascosto e il pulsante fullscreen scompare durante il fullscreen. Il collaudo funzionale comunicato è positivo; approvazione delle nuove rifiniture, merge e rilascio rimangono successivi.
+
+## Approvazione definitiva e versione ufficiale v1.0.0
+
+L'utente ha confermato che le rifiniture GFX-01, GFX-02, UI-01 e UI-02 funzionano come richiesto e ha approvato definitivamente il risultato funzionale e grafico complessivo. Ha autorizzato esplicitamente il merge della PR #3 e la pubblicazione della release stabile v1.0.0 nel repository privato. La build approvata è `dist/TOMBOLA.html` al commit `e347fbe955e231c52e0fc91efc0d237814641449`; i successivi aggiornamenti di chiusura non cambiano la build. Nessuna conferma specifica di stampa fisica, proiezione o funzionamento offline è stata comunicata per l'ultima build.
