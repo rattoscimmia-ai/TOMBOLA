@@ -4,7 +4,9 @@
 - Gate di portabilità del PoC: APPROVATO. Non equivale al collaudo della build finale.
 - Architettura finale confermata: unico `TOMBOLA.html` autonomo, offline e avviabile con doppio clic, senza installazioni o servizi sul PC aziendale.
 - Gestione dello sviluppo: Codex Cloud e repository GitHub privato `rattoscimmia-ai/TOMBOLA`.
-- Fase 01: CHIUSA e APPROVATA formalmente. L'utente comunica revisione tecnica indipendente favorevole, A01–A08 PASS e nessuna anomalia; vedere `COLLAUDO_FASE_01.md`. Fase 02 non avviata, richiede autorizzazione esplicita.
-- Build architetturale `dist/TOMBOLA.html`: sviluppo, non utilizzabile per una partita; il collaudo finale dell'applicazione resta necessario. SHA-256 di riferimento nel repository: `7a1cddb2a7046415d458e1239114ee442ff3ad79eac69269d13ecd2b195149ea`. L'hash del file effettivamente collaudato non è stato comunicato.
-- Osservazioni non bloccanti: validazione matematica completa nella Fase 02, recupero tabellone dopo riavvio console nella Fase 07, adeguatezza limite import backup 5 MB nella Fase 09. Vedere `DECISION_LOG.md`.
+- Fase 01: CHIUSA e APPROVATA formalmente. L'utente comunica revisione tecnica indipendente favorevole, A01–A08 PASS e nessuna anomalia; vedere `COLLAUDO_FASE_01.md`. Fase 02 autorizzata e in revisione, non formalmente approvata; Fase 03 non avviata e richiede autorizzazione esplicita.
+- Build Fase 01 storica (non la build attuale): SHA-256 di riferimento: `7a1cddb2a7046415d458e1239114ee442ff3ad79eac69269d13ecd2b195149ea`. L'hash del file effettivamente collaudato non è stato comunicato.
+- Fase 02: validazione matematica implementata e testata automaticamente; collaudo aziendale e approvazione ancora necessari. Osservazioni non bloccanti successive: recupero tabellone dopo riavvio console nella Fase 07, adeguatezza limite import backup 5 MB nella Fase 09. Vedere `DECISION_LOG.md`.
 - PoC: `dist/TOMBOLA_POC.html`, SHA-256 `d05459b04788bbded112acc28156378221a94d7ca2cff05431fd11a52e33e7ba`.
+
+- Build corrente `dist/TOMBOLA.html`: sviluppo Fase 02, SHA-256 `d276c063c2f4fb0d5fe7a5a41b60568f32d6059729af16a5e0796ec76acbe76e`, non utilizzabile per una partita; collaudo finale e collaudo Fase 02 necessari. Vedere `CARD_GENERATOR.md`, `REPORT_FASE_02.md` e `COLLAUDO_FASE_02.md`.

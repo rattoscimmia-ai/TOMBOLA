@@ -9,7 +9,7 @@
 | D04 | Cartelle tradizionali, univoche, numerate; 6 per A4; serie complete da 90 numeri; PDF e ristampa. |
 | D05 | Opzione C: estrazione fisica e digitale selezionabile. |
 | D06 | Opzione B: rilevamento automatico privato, dichiarazione partecipante e verifica/conferma manuale. Ex aequo rilevati. |
-| D07 | Attivazione automatica delle cartelle generate; aggiunte, ristampa, disattivazione di quelle non distribuite. |
+| D07 | Attivazione automatica delle cartelle emesse; aggiunte, ristampa, disattivazione di quelle non distribuite. Le eccedenze rimangono in riserva secondo D17. |
 | D08 | Premi configurabili, categorie classiche e Tombolino opzionale, partite consecutive con stesse cartelle. |
 | D09 | Due finestre, Windows Estendi, spostamento manuale, proiettore fullscreen, sincronizzazione e riapertura. |
 | D10 | Offline, nessuna installazione, amministratore o IT; doppio clic; un HTML autonomo obiettivo vincolante, prova empirica preventiva. |
@@ -19,10 +19,13 @@
 | D14 | Fase 00 chiusa: l’utente comunica P01–P08 PASS, nessuna anomalia e approva formalmente il gate. |
 | D15 | Architettura finale confermata: un unico `TOMBOLA.html` autonomo, offline e avviabile con doppio clic, senza installazioni o servizi sul PC aziendale. |
 | D16 | Fase 01 chiusa e approvata formalmente: l'utente comunica A01–A08 PASS, nessuna anomalia e revisione tecnica indipendente favorevole della PR #2. |
+| D17 | Serie complete da sei; emettere e attivare solo la quantità richiesta e usare prioritariamente le eccedenze in riserva nelle emissioni successive. |
+| D18 | Nessun insieme duplicato di 15 numeri nel set, anche con diversa disposizione e includendo riserva e disattivate. |
+| D19 | Stati Riserva, Attiva e Disattivata; solo emesse attive eleggibili alle vincite; le emesse sono disattivabili e riattivabili senza cambiare ID o contenuto. |
+| D20 | Quantità diretta oppure partecipanti × cartelle; valori iniziali modificabili 40 e 3. |
 
 ## Proposte / non ancora confermate puntualmente
 - Regole di gioco ambigue elencate in GAME_RULES.md (sequenza premi, dichiarazione tardiva, ex aequo e chiusura, riuso cartelle/righe, tombolino, undo dopo conferma, congelamento attive).
-- Quantità non multipla di 6: serie completa interna, emettere solo richieste, conservare resto. Nessun limite arbitrario al numero cartelle; capacità pratica da misurare.
 - Stampa: dialogo nativo PDF come prima scelta, eventuale export PDF diretto da valutare in fase 03; non richiedere componenti installati.
 - Dettagli di protocollo, formato backup, implementazione, accessibilità e layout responsivo sono responsabilità tecnica di Codex, nei vincoli. Le scelte che cambiano l'esperienza o i requisiti richiedono approvazione.
 
@@ -41,6 +44,10 @@ I mockup sono stati approvati come direzione visiva, non come dati matematici. I
 - Nessuna nuova regola di gioco è stata approvata. La Fase 01 è stata approvata secondo D16.
 
 ## Osservazioni non bloccanti per le fasi successive
-- Fase 02: validazione matematica completa delle cartelle e delle serie.
+- Fase 02: validazione matematica completa di cartelle e serie implementata e sottoposta a test automatici; collaudo aziendale e approvazione della Fase 02 ancora da eseguire.
 - Fase 07: gestione del recupero del tabellone dopo il riavvio della console.
 - Fase 09: verificare l'adeguatezza del limite di importazione dei backup di 5 MB, senza decidere ora modifiche al limite.
+
+## Scelte tecniche — Fase 02
+- Generatore a flusso massimo e backtracking limitato, controlli indipendenti e schema privato versione 2; migrazione esplicita dei soli backup Fase 01 privi di cartelle/serie.
+- Modifiche alle cartelle bloccate in presenza di una partita come protezione temporanea; politica operativa aperta per la Fase 04. Il limite backup di 5 MB resta da valutare nella Fase 09.

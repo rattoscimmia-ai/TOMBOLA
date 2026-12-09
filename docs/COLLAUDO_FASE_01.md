@@ -30,4 +30,4 @@ Gli hash delle copie effettivamente collaudate non sono stati comunicati: non è
 - Fase 07: gestione del recupero del tabellone dopo il riavvio della console.
 - Fase 09: verifica dell'adeguatezza del limite di importazione dei backup di 5 MB.
 
-La Fase 02 non è iniziata e richiede autorizzazione esplicita. La build architetturale non è utilizzabile per una partita; la futura build finale richiede un proprio collaudo aziendale.
+Alla chiusura della Fase 01 la Fase 02 non era ancora iniziata; per lo stato corrente vedere `STATUS.md`. La build architetturale non è utilizzabile per una partita; la futura build finale richiede un proprio collaudo aziendale.

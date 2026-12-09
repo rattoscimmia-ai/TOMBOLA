@@ -2,7 +2,7 @@
 T.boardLink = (() => {
  function consoleSide(win,store,onStatus) {
   let child=null, last=0, revision=0, connected=false;
-  function send(){if(child && !child.closed) child.postMessage(T.protocol.snapshot(store.get(),revision),'*');}
+  function send(){if(child && !child.closed){try{child.postMessage(T.protocol.snapshot(store.get(),revision),'*')}catch(_){connected=false;onStatus('Collegamento al tabellone non disponibile. Riaprilo dalla console.')}}}
   function receive(e){if (!child || e.source!==child || !T.protocol.valid(e.data) || e.data.type!=='hello') return; last=Date.now(); connected=true; onStatus('Tabellone collegato.'); send();}
   win.addEventListener('message',receive);
   store.subscribe(()=>{revision++;send();});
