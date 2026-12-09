@@ -25,8 +25,8 @@ Schema privato 5: per ciascuna partita archiviata conserva copia di cartelle, se
 ## Verifiche eseguite e limiti
 
 - Test Node: 37 superati, compreso lo stress di 10.000 serie / 60.000 cartelle e test di esclusione del perdente della Tombola, uno e due posti in spareggio, migrazione e reset.
-- Browser Chromium headless `about:blank`: otto simulazioni superate per generazione, recupero, navigazione, popup, partita, ripristino, spareggio digitale, bozze e schermate premio; nessuna prova diretta `file://` della nuova build. Le simulazioni non provano Windows, Edge o Chrome del PC aziendale, stampa fisica e proiezione.
-- PDF prodotti per 1, 6, 7, 33, 120, 180 cartelle: rispettivamente 1, 1, 2, 6, 20, 30 pagine; controllati conteggio e riserve escluse. PDF 33 in `evidenze-postcollaudo/cartelle-demo.pdf`.
+- Browser Chromium headless `about:blank`: otto simulazioni superate per generazione, recupero, navigazione, popup, partita, ripristino, spareggi digitali e manuali, recupero prima e dopo il risultato, bozze e schermate premio; nessuna prova diretta `file://` della nuova build. Le simulazioni non provano Windows, Edge o Chrome del PC aziendale, stampa fisica e proiezione.
+- PDF prodotti per 1, 6, 7, 33, 120, 180 cartelle: rispettivamente 1, 1, 2, 6, 20, 30 pagine; controllati conteggio e riserve escluse. PDF 33 in `evidenze-postcollaudo/cartelle-demo.pdf`. Ispezionate visivamente prima e ultima pagina di ciascuno dei sei PDF; non è stata verificata ogni pagina intermedia.
 - Tabellone ordinario: dimensioni documentate senza overflow a 1366×768 e 1920×1080 in Chromium headless; test su proiettore non eseguito.
 - Studio: `STUDIO_GENERATORE.md` e `STUDIO_DATI.json`; 120.000 simulazioni, metodo e limiti dichiarati.
 
@@ -34,6 +34,6 @@ Nuovo collaudo aziendale richiesto prima dell'approvazione: offline effettivo, E
 
 ## Limiti residui espliciti
 
-La preparazione delle cartelle e la configurazione dei premi restano in due sezioni: non è stato realizzato un unico percorso guidato di configurazione dell’evento. Il restyling ha interessato controlli, schede, tabellone, overlay e contrasto di stampa, ma non costituisce una riprogettazione integrale delle schermate e va sottoposto a valutazione estetica. La prova browser dedicata allo spareggio manuale e al ripristino della finestra durante uno spareggio, e l’ispezione grafica di tutti i formati PDF richiesti, non sono state completate; i relativi casi automatici di motore non sostituiscono questi controlli. La nuova build non è pronta per approvazione finale finché tali punti e il collaudo aziendale non saranno completati.
+La preparazione delle cartelle e la configurazione dei premi restano in due sezioni: non è stato realizzato un unico percorso guidato di configurazione dell’evento. Il restyling ha interessato controlli, schede, tabellone, overlay e contrasto di stampa, ma non costituisce una riprogettazione integrale delle schermate e va sottoposto a valutazione estetica. La stampa fisica e la rilettura grafica di ogni singola pagina dei PDF più lunghi non sono state effettuate. La nuova build non è pronta per approvazione finale finché tali punti e il collaudo aziendale non saranno completati.
 
 SHA-256 della build generata: `b6da044ed1cabc37d1828052766c21c71b24be32cc50cf918ac31712973ad808`. SHA-256 del PoC storico: `d05459b04788bbded112acc28156378221a94d7ca2cff05431fd11a52e33e7ba`, invariato rispetto al valore atteso. Questi hash identificano i file qui generati e non il file effettivamente usato nel primo collaudo aziendale, il cui hash non è stato comunicato.
