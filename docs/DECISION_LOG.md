@@ -75,3 +75,7 @@ L'utente ha approvato il mantenimento del generatore tradizionale sulla base del
 ## Decisioni dopo il secondo collaudo
 
 La riservatezza precedente è superata per gli ID delle sole cartelle assegnatarie, ora pubblici anche nel riepilogo. Candidati e perdenti rimangono riservati. Le celebrazioni non hanno scadenza e sono chiuse dalla console; il precedente parametro di durata è ignorato. Le stelle animate inferiori delle celebrazioni sono eliminate, quelle superiori conservate. Dettagli ed esito del collaudo in `CORREZIONI_SECONDO_COLLAUDO.md`.
+
+## Rifiniture successive al collaudo finale
+
+La stampa passa a tre cartelle A4 verticali, in una colonna a tutta larghezza; la serie matematica rimane di sei cartelle. Il messaggio pubblico di connessione riuscita è nascosto e il pulsante fullscreen scompare durante il fullscreen. Il collaudo funzionale comunicato è positivo; approvazione delle nuove rifiniture, merge e rilascio rimangono successivi.

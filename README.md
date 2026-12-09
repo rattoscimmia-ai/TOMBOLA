@@ -39,3 +39,5 @@ Copiare `dist/TOMBOLA.html` sul PC aziendale e aprirlo offline con doppio clic. 
 Per il percorso di preparazione unificato, le evidenze grafiche e la checklist del secondo collaudo vedere `docs/REPORT_RESTYLING_V1.md`. Il primo collaudo non si estende automaticamente alle build successive.
 
 Il secondo collaudo e la verifica finale mirata delle correzioni sono descritti in `docs/CORREZIONI_SECONDO_COLLAUDO.md`. Le sole cartelle premiate sono pubbliche; le celebrazioni terminano dalla console.
+
+La stampa corrente usa tre cartelle A4 a tutta larghezza per foglio; una serie matematica resta composta da sei cartelle. Le ultime rifiniture e la verifica visiva prima del rilascio sono documentate in `docs/RIFINITURE_PRE_RILASCIO.md`.

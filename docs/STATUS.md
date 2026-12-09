@@ -19,3 +19,7 @@ La preparazione in sei passaggi e la revisione grafica della candidata sono docu
 ## Secondo collaudo e correzioni
 
 L'utente ha comunicato l'esito positivo nel perimetro documentato in `CORREZIONI_SECONDO_COLLAUDO.md` e ha approvato esteticamente le celebrazioni, con le modifiche puntuali richieste. La nuova candidata richiede la breve verifica finale e l'approvazione esplicita prima del rilascio.
+
+## Collaudo finale e rifiniture
+
+L'utente ha comunicato esito positivo del collaudo finale per il funzionamento generale della candidata precedente. La verifica visiva delle quattro rifiniture su stampa e tabellone è ancora richiesta prima di approvare merge e rilascio: vedere `RIFINITURE_PRE_RILASCIO.md`.

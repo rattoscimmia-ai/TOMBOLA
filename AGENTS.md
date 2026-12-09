@@ -32,3 +32,7 @@
 - Sono pubblici gli identificativi delle sole cartelle assegnatarie, compresi nel riepilogo; candidati e perdenti restano privati. Non trasmettere lo stato privato completo.
 - La celebrazione resta attiva fino alla chiusura dalla console; bloccare le operazioni incompatibili. La durata delle vecchie configurazioni è ignorata.
 - Non effettuare merge o rilascio senza approvazione esplicita; il secondo collaudo positivo riguarda soltanto il perimetro comunicato.
+
+## Decisione successiva al collaudo finale
+- L'utente ha approvato il funzionamento generale della candidata collaudata; le quattro rifiniture GFX-01, GFX-02, UI-01 e UI-02 richiedono la sua verifica visiva prima del rilascio.
+- Stampa A4 verticale: tre cartelle a tutta larghezza per foglio; le serie matematiche restano composte da sei. Non modificare generatore, PoC o meccanismo di sincronizzazione per questa rifinitura.
