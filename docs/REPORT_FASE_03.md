@@ -1,0 +1,7 @@
+# Fase 03 — verifiche della candidata
+
+Implementati stampa nativa A4, premi e immagini locali, estrazione fisica/digitale, candidati privati, conferma ed ex aequo, Tombolino, revoca/undo, congelamento, storico, tabellone, impostazioni audio locali e backup v4. I backup precedenti validi vengono migrati; una partita demo precedente è conservata fino ad azzeramento esplicito.
+
+Test di sviluppo: `node --test tests/cards.test.cjs tests/architecture.test.cjs tests/full_game.test.cjs`: 27 PASS, incluso stress di 10.000 serie con 60.000 firme univoche (2,347 s nell’ambiente di sviluppo) e simulazione completa. In Chromium headless `about:blank`: simulazioni `tests/recovery_browser.cjs`, `tests/cards_browser.cjs`, `tests/architecture_browser.cjs`, `tests/full_browser.cjs` e PoC `tests/simulazione.cjs` PASS. La prova di due finestre usa HTML caricato in memoria, non `file://`. PDF headless A4: 7 cartelle su 2 pagine. Le immagini in `screenshots/` mostrano dati di prova della build effettiva; il tabellone è stato verificato a 1600×900 senza scroll in quello scenario.
+
+Il browser gestito Cloud blocca `file://`: il collaudo reale Windows con doppio clic, dialogo stampa/PDF, stampa fisica, proiettore, fullscreen, storage e voce locale non è stato eseguito per questa build. L'approvazione Fase 02 riguarda la versione precedente, non la candidata. Il PoC storico è invariato. La Fase 03 non è formalmente approvata; il collaudo finale è la Fase 04.

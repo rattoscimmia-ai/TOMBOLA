@@ -5,7 +5,7 @@
 | 00 | Portabilità | Conclusa e approvata |
 | 01 | Architettura | Conclusa e approvata |
 | 02 | Generatore matematico | Approvata; collaudo pratico positivo comunicato dall’utente |
-| 03 | Applicazione completa, incluse le precedenti fasi 03–09 | Autorizzata; sviluppo in corso |
+| 03 | Applicazione completa, incluse le precedenti fasi 03–09 | Candidata v1.0; non formalmente approvata |
 | 04 | Collaudo finale, correzioni e distribuzione | Successiva alla Fase 03 |
 
 Non sono richieste approvazioni intermedie nello sviluppo della Fase 03. Non effettuare merge né dichiarare la Fase 03 formalmente approvata senza autorizzazione.

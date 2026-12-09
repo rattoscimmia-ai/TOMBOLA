@@ -1,6 +1,6 @@
 # Collaudo aziendale — Fase 02
 
-**Stato: da eseguire.** La build è di sviluppo, non usare per una partita reale. Annotare data, versione Windows e browser, profilo, percorso e SHA-256 del file effettivamente provato. Non modificare policy aziendali.
+**Stato: Fase 02 approvata.** L'utente ha comunicato esito pratico positivo per le verifiche elencate in `REPORT_FASE_02.md`; le altre casistiche non sono state dichiarate eseguite. Checklist storica: La build è di sviluppo, non usare per una partita reale. Annotare data, versione Windows e browser, profilo, percorso e SHA-256 del file effettivamente provato. Non modificare policy aziendali.
 
 1. Scaricare `dist/TOMBOLA.html` dal branch della PR; copiare solo il file sul PC aziendale. Aprire con doppio clic offline in Edge o Chrome già installato. Verificare logo, titolo e avviso di sviluppo.
 2. In Preparazione selezionare quantità diretta 7, generare e confermare: verificare 7 emesse/attive, 5 riserva, 2 serie e ID progressivi. Cercare `001`, aprire la griglia e annotare ID e numeri.

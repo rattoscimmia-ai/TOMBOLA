@@ -2,6 +2,8 @@
 
 - Fasi 00 e 01: concluse e approvate.
 - Fase 02: chiusa e approvata dall’utente; riferimento `d1e822d8b08897cdf843719e9b3da6153b9023e7`. Collaudo pratico comunicato positivo per avvio locale, generazione, riserve, emissioni incrementali, stabilità, stati, modalità partecipanti, input invalidi, protezione da emissioni accidentali, persistenza, export e import; nessuna anomalia segnalata. Non sono riferiti esiti di altre prove manuali.
-- Fase 03: applicazione completa autorizzata e in sviluppo sulla PR #3; non formalmente approvata.
+- Fase 03: build candidata v1.0 realizzata sulla PR #3, non formalmente approvata; collaudo finale aziendale ancora necessario. SHA-256 `165bf0a34342b80ef1a1feb0d5b43a98231c6a6017e4442ac101f680dff7d36a`.
 - Fase 04: collaudo finale e distribuzione, successiva.
 - Prodotto finale: un unico `TOMBOLA.html` autonomo e offline. PoC storico invariato.
+
+- Limiti: il browser Cloud blocca le prove `file://`; il dialogo e la stampa fisica sul PC aziendale restano da verificare. Dettagli in `REPORT_FASE_03.md`.

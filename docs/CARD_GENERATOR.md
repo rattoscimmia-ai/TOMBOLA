@@ -1,3 +1,5 @@
+> Nota Fase 03: il generatore matematico è invariato; lo schema corrente è v4 e il limite comune export/import è 20.000.000 byte. Le sezioni seguenti descrivono la Fase 02 storica.
+
 # Generatore di cartelle — Fase 02
 
 La build `dist/TOMBOLA.html` è ancora di sviluppo e non è utilizzabile per una partita. Generazione e consultazione sono operative; stampa definitiva, gioco e vincite non sono implementati.

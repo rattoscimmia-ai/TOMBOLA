@@ -2,6 +2,10 @@
 
 Stato: Fase 01 chiusa e formalmente approvata dall'utente dopo A01–A08 PASS e revisione tecnica indipendente favorevole, come comunicato in `COLLAUDO_FASE_01.md`. `dist/TOMBOLA.html` è una build di sviluppo, non è utilizzabile per giocare. `dist/TOMBOLA_POC.html` rimane il riferimento storico della Fase 00. La build finale resta un solo HTML autonomo, offline, da aprire con doppio clic su Edge/Chrome Windows, senza server, installazioni o IT.
 
+## Aggiornamento Fase 03
+
+La build candidata aggiunge motore puro `src/phase03/game.js`, presentazione/print/audio e modello versione 4. I backup v1/v2/v3 validi vengono migrati esplicitamente; backup v4 includono sessione, premi, immagini e storico. Import ed export hanno limite comune di 20.000.000 byte; foto locali fino a 1.000.000 byte, per limitare le dimensioni. Gli stati oltre il limite non sono applicati. I precedenti paragrafi descrivono le fasi storiche.
+
 ## Aggiornamento Fase 02
 
 La Fase 02 introduce `src/phase02/cards.js`, validazione matematica, riserve e `schemaVersion: 3`; la descrizione dettagliata, la migrazione dal formato Fase 01 e i limiti sono in `CARD_GENERATOR.md`. Le sezioni seguenti descrivono la base storica della Fase 01, salvo dove indicato.

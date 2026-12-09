@@ -5,7 +5,7 @@ Baseline di progettazione v1.0 · 9 dicembre 2026 · Bioggio Pharma Manufacture
 Applicazione aziendale per una tombola tradizionale con cartelle cartacee, console organizzatore e tabellone pubblico. Circa 40 partecipanti, quantità di cartelle variabile. Sviluppo con Codex Cloud e repository privato `rattoscimmia-ai/TOMBOLA`; il prodotto finale resta locale e offline.
 
 ## Stato e ripresa del lavoro
-La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 è chiusa e formalmente approvata: l'utente ha comunicato A01–A08 PASS, nessuna anomalia e revisione tecnica indipendente favorevole; vedere `docs/COLLAUDO_FASE_01.md`. La Fase 02 è chiusa e approvata con collaudo pratico positivo comunicato dall’utente. La nuova Fase 03 per l’applicazione completa è autorizzata.
+La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 è chiusa e formalmente approvata: l'utente ha comunicato A01–A08 PASS, nessuna anomalia e revisione tecnica indipendente favorevole; vedere `docs/COLLAUDO_FASE_01.md`. La Fase 02 è chiusa e approvata con collaudo pratico positivo comunicato dall’utente. La nuova Fase 03 per l’applicazione completa è candidata al collaudo, non formalmente approvata.
 
 Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere il lavoro. `PROMPT_CODEX_FASE_00.md` è una consegna storica, non un'istruzione per ripetere la fase.
 
@@ -23,11 +23,15 @@ Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere i
 - `docs/CARD_GENERATOR.md`, `docs/REPORT_FASE_02.md`, `docs/COLLAUDO_FASE_02.md`: generatore, test e collaudo.
 - `assets/`: logo originale e due mockup approvati come riferimento estetico, non cartelle valide da usare.
 
-Le directory `src`, `tests` e `dist` contengono i sorgenti e i test delle Fasi 01 e 02 e la build di sviluppo `dist/TOMBOLA.html`, non utilizzabile per giocare. `dist/TOMBOLA_POC.html` è dimostrativo, non è l'applicazione definitiva.
+La build `dist/TOMBOLA.html` è candidata v1.0 al collaudo finale aziendale; sorgenti e test sono in `src` e `tests`. `dist/TOMBOLA_POC.html` è dimostrativo, non è l'applicazione definitiva.
 
 ## Distribuzione attesa
 Architettura finale approvata: un solo file `dist/TOMBOLA.html` completamente autonomo, apribile con doppio clic nel browser già presente, senza installazione, rete o servizi. Qualunque incompatibilità con policy aziendali va documentata; nessuna soluzione può aggirarle o garantire compatibilità universale. Nessun cambio di architettura senza approvazione.
 
 ## Build e test di sviluppo
 
-`python3 src/phase01/build.py` produce `dist/TOMBOLA.html`; `node --test tests/cards.test.cjs tests/architecture.test.cjs` esegue i test del generatore e dell’architettura. Python e Node servono solo nello sviluppo. Dettagli in `docs/ARCHITECTURE.md` e `docs/REPORT_FASE_01.md`.
+`python3 src/phase01/build.py` produce `dist/TOMBOLA.html`; `node --test tests/cards.test.cjs tests/architecture.test.cjs tests/full_game.test.cjs` esegue i test del generatore e dell’architettura. Python e Node servono solo nello sviluppo. Dettagli in `docs/ARCHITECTURE.md` e `docs/REPORT_FASE_01.md`.
+
+## Prova rapida
+
+Copiare `dist/TOMBOLA.html` sul PC aziendale e aprirlo offline con doppio clic. Generare alcune cartelle, selezionarle e aprire Stampa/Salva come PDF; configurare i premi; avviare una partita e provare estrazione, verifica di una dichiarazione e tabellone pubblico. Esportare e reimportare un backup di prova. Non usare ancora per un evento senza il collaudo finale.
