@@ -1,0 +1,11 @@
+# Premi, dichiarazioni e spareggi
+
+Per ogni categoria attiva si configura un premio unico (predefinito), una quantità limitata intera positiva oppure una disponibilità illimitata. L'abilitazione è distinta dalla disponibilità. Configurazione, dettagli e disponibilità sono congelati quando inizia la partita; le quantità si riferiscono all'unico evento della categoria, non a eventi ripetuti.
+
+Quando una cartella raggiunge la soglia sull'ultimo estratto si apre la verifica privata. L'organizzatore conferma le dichiarazioni valide e chiude la raccolta. Se i premi bastano vengono assegnati a tutti i confermati. Se non bastano, i confermati restano vincitori validati e si apre uno spareggio per i posti disponibili. La console conserva separatamente il numero di vincitori e gli assegnatari effettivi. Nessun numero può essere estratto e la partita non può essere conclusa durante la verifica o lo spareggio.
+
+Lo spareggio digitale sceglie senza reinserimento con la sorgente casuale del browser; quello manuale registra esattamente gli ID scelti con una procedura esterna dall'organizzatore. Entrambi richiedono conferma e registrano il risultato prima della finalizzazione. Non si può ripetere o revocare uno spareggio registrato; prima del risultato è possibile riaprire la raccolta per correggere le dichiarazioni. La finalizzazione assegna i premi e fa avanzare la partita. Il backup conserva la fase e il risultato registrato: esportarlo prima di cambiamenti o pulizie del browser.
+
+Tutte le cartelle con Tombola validamente confermata sono escluse dal Tombolino, anche se non assegnatarie dopo lo spareggio. Se nessuna cartella ammissibile può più completare la soglia, la partita termina e la ragione della mancata assegnazione viene conservata nello storico. Il tabellone riceve esclusivamente conteggi e informazioni pubbliche sul premio; non riceve ID cartella né risultati individuali.
+
+L'azzeramento delle cartelle richiede assenza di partita corrente: archiviare prima quella conclusa. Sono conservati premi, impostazioni e snapshot storici. Il ripristino completo elimina anche storico e impostazioni, previa conferma. Esportare prima un backup se i dati servono. La nuova partita dopo archiviazione riusa cartelle e premi e riparte dalla disponibilità configurata.

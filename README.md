@@ -5,7 +5,7 @@ Baseline di progettazione v1.0 · 9 dicembre 2026 · Bioggio Pharma Manufacture
 Applicazione aziendale per una tombola tradizionale con cartelle cartacee, console organizzatore e tabellone pubblico. Circa 40 partecipanti, quantità di cartelle variabile. Sviluppo con Codex Cloud e repository privato `rattoscimmia-ai/TOMBOLA`; il prodotto finale resta locale e offline.
 
 ## Stato e ripresa del lavoro
-La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 è chiusa e formalmente approvata: l'utente ha comunicato A01–A08 PASS, nessuna anomalia e revisione tecnica indipendente favorevole; vedere `docs/COLLAUDO_FASE_01.md`. La Fase 02 è chiusa e approvata con collaudo pratico positivo comunicato dall’utente. La nuova Fase 03 per l’applicazione completa è candidata al collaudo, non formalmente approvata.
+La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 è chiusa e formalmente approvata: l'utente ha comunicato A01–A08 PASS, nessuna anomalia e revisione tecnica indipendente favorevole; vedere `docs/COLLAUDO_FASE_01.md`. La Fase 02 è chiusa e approvata con collaudo pratico positivo comunicato dall’utente. La Fase 03 per l’applicazione completa non è formalmente approvata. Il primo collaudo aziendale ha riguardato la baseline `1ba398b0ecec779ec8981363e3291accdb66765a`; il successivo intervento su premi, spareggi e interfaccia richiede un secondo collaudo. Vedere `docs/POST_COLLAUDO_V1.md` e `docs/REGOLAMENTO_PREMI.md`.
 
 Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere il lavoro. `PROMPT_CODEX_FASE_00.md` è una consegna storica, non un'istruzione per ripetere la fase.
 
@@ -23,7 +23,7 @@ Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere i
 - `docs/CARD_GENERATOR.md`, `docs/REPORT_FASE_02.md`, `docs/COLLAUDO_FASE_02.md`: generatore, test e collaudo.
 - `assets/`: logo originale e due mockup approvati come riferimento estetico, non cartelle valide da usare.
 
-La build `dist/TOMBOLA.html` è candidata v1.0 al collaudo finale aziendale; sorgenti e test sono in `src` e `tests`. `dist/TOMBOLA_POC.html` è dimostrativo, non è l'applicazione definitiva.
+La build `dist/TOMBOLA.html` è una versione di sviluppo post-collaudo, non ancora approvata; sorgenti e test sono in `src` e `tests`. `dist/TOMBOLA_POC.html` è dimostrativo, non è l'applicazione definitiva.
 
 ## Distribuzione attesa
 Architettura finale approvata: un solo file `dist/TOMBOLA.html` completamente autonomo, apribile con doppio clic nel browser già presente, senza installazione, rete o servizi. Qualunque incompatibilità con policy aziendali va documentata; nessuna soluzione può aggirarle o garantire compatibilità universale. Nessun cambio di architettura senza approvazione.

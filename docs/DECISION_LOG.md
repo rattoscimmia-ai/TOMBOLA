@@ -63,3 +63,7 @@ I mockup sono stati approvati come direzione visiva, non come dati matematici. I
 - F02-R01: esportazione preliminare e azzeramento esplicito per partita dimostrativa Fase 01 o partita con provenienza non determinata; recupero del contenuto locale non migrabile con export originale e reset confermato. Nessuna nuova regola di gioco.
 - F02-R02: limite tecnico 1.000 per operazione, stima prudenziale rispetto ai 5.000.000 byte di backup e paginazione a 50; limite backup storico della Fase 02, rivalutato nella nuova Fase 03.
 - F02-R03: dopo ogni emissione la quantità diretta è vuota; ogni emissione richiede conferma. I valori 40 × 3 rimangono proposti per la preparazione iniziale.
+
+## Regole post primo collaudo della candidata
+
+L'utente ha richiesto premio unico, limitato o illimitato per categoria; dichiarazione validata distinta dall'assegnazione; spareggi manuali o digitali quando i premi non bastano, senza ripetizione del risultato registrato. Tutte le Tombole confermate sono escluse dal Tombolino. Se nessuna cartella è ammissibile si registra il premio non assegnato. Si conservano snapshot autonomi per lo storico. Si è valutato il generatore ottimizzato, ma lo studio documentato non ha dimostrato un vantaggio pratico e un'equità sufficienti: si mantiene quello tradizionale. Il risultato dello studio non è un'approvazione di rilascio.

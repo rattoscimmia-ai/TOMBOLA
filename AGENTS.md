@@ -22,3 +22,8 @@
 - Titolo solo `TOMBOLA`. Vietate le diciture `Corporate Christmas Edition`, `Powered by Rattoscimmia` e `TOMBOLA AZIENDALE` nell'interfaccia e nelle stampe.
 - Non aggiungere account, registrazione nominativa, denaro, servizi web o funzioni fuori perimetro.
 - A fine fase aggiornare `docs/STATUS.md`, `docs/DECISION_LOG.md` (senza falsificare approvazioni), documentare file modificati, test eseguiti/esiti, limiti, passaggi manuali e prossima fase. Non occultare fallimenti o compromessi.
+
+## Regole approvate dopo il primo collaudo della candidata
+- Le disponibilità dei premi sono uniche, limitate o illimitate e si congelano all’avvio; gli spareggi e la distinzione fra validazione e assegnazione sono descritti in `docs/REGOLAMENTO_PREMI.md`. Tutte le Tombole confermate sono escluse dal Tombolino.
+- L’azzeramento delle cartelle deve conservare snapshot storici autonomi. Il generatore tradizionale rimane attivo in seguito allo studio `docs/STUDIO_GENERATORE.md`.
+- Il primo collaudo comunicato riguarda soltanto la baseline identificata in `docs/POST_COLLAUDO_V1.md`; non attribuirlo a build successive. Il secondo collaudo e l’approvazione estetica sono ancora richiesti.
