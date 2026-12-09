@@ -33,3 +33,7 @@ Nuovi: `src/phase02/` (generatore, validatore v1 e UI), `tests/cards.test.cjs`, 
 - **R03:** 40 × 3 solo alla preparazione iniziale, dopo ogni emissione quantità diretta vuota, conferma della quantità prima di ogni emissione. Le modifiche alla vista mantengono i valori digitati.
 
 Verifiche aggiornate: `node --test tests/cards.test.cjs tests/architecture.test.cjs` 19 PASS, con stress 10.000 serie e 60.000 firme indipendenti in 2,386 s. Con `NODE_PATH=/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules`, `node tests/recovery_browser.cjs`, `node tests/cards_browser.cjs`, `node tests/architecture_browser.cjs` e `node tests/simulazione.cjs`: PASS in `about:blank` con storage simulato. Include cancellazione/conferma dei reset, export originale, migrazioni, input estremi, paginazione e quantità successive. `tests/poc.cjs` rimane non eseguibile: `ERR_BLOCKED_BY_ADMINISTRATOR` su `file://`. Non costituisce prova sul PC aziendale. PoC storico invariato.
+
+## Chiusura comunicata dall'utente
+
+L'utente approva la Fase 02 e riferisce collaudo pratico positivo per avvio locale, generazione, riserve, emissioni incrementali, stabilità cartelle, stati, modalità per partecipanti, input invalidi, protezione dalle emissioni accidentali, persistenza, export e import backup; nessuna anomalia segnalata. Commit di riferimento `d1e822d8b08897cdf843719e9b3da6153b9023e7`. Non sono stati comunicati risultati delle altre prove manuali né dettagli dell'ambiente o hash della copia collaudata. La nuova roadmap autorizza la Fase 03 completa.

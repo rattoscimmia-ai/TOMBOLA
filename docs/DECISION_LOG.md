@@ -24,8 +24,15 @@
 | D19 | Stati Riserva, Attiva e Disattivata; solo emesse attive eleggibili alle vincite; le emesse sono disattivabili e riattivabili senza cambiare ID o contenuto. |
 | D20 | Quantità diretta oppure partecipanti × cartelle; valori iniziali modificabili 40 e 3. |
 
+## Decisioni approvate per la nuova Fase 03
+
+- Roadmap semplificata: Fase 02 approvata, Fase 03 applicazione completa, Fase 04 collaudo finale e distribuzione.
+- Premi in sequenza Ambo, Terno, Quaterna, Cinquina, Tombola e Tombolino facoltativo; saltare le categorie disabilitate; Tombolino richiede Tombola.
+- Candidati privati solo se l'ultima estrazione completa la soglia del premio corrente; verifica prima della successiva estrazione, conferma manuale e chiusura anche senza dichiarazioni. Ex aequo gestiti senza sorteggio automatico.
+- Riuso di cartella e riga consentito; Tombolino successivo su cartella diversa dalle Tombole già confermate.
+- Undo bloccato finché non siano revocate esplicitamente le vincite compromesse; cartelle attive e premi congelati all'avvio; conclusione a premi esauriti, numeri esauriti o per comando confermato.
+
 ## Proposte / non ancora confermate puntualmente
-- Regole di gioco ambigue elencate in GAME_RULES.md (sequenza premi, dichiarazione tardiva, ex aequo e chiusura, riuso cartelle/righe, tombolino, undo dopo conferma, congelamento attive).
 - Stampa: dialogo nativo PDF come prima scelta, eventuale export PDF diretto da valutare in fase 03; non richiedere componenti installati.
 - Dettagli di protocollo, formato backup, implementazione, accessibilità e layout responsivo sono responsabilità tecnica di Codex, nei vincoli. Le scelte che cambiano l'esperienza o i requisiti richiedono approvazione.
 
@@ -44,7 +51,7 @@ I mockup sono stati approvati come direzione visiva, non come dati matematici. I
 - Nessuna nuova regola di gioco è stata approvata. La Fase 01 è stata approvata secondo D16.
 
 ## Osservazioni non bloccanti per le fasi successive
-- Fase 02: validazione matematica completa di cartelle e serie implementata e sottoposta a test automatici; collaudo aziendale e approvazione della Fase 02 ancora da eseguire.
+- Fase 02: validazione matematica completa di cartelle e serie implementata e sottoposta a test automatici; collaudo pratico positivo e approvazione della Fase 02 comunicati dall’utente.
 - Fase 07: gestione del recupero del tabellone dopo il riavvio della console.
 - Fase 09: verificare l'adeguatezza del limite di importazione dei backup di 5 MB, senza decidere ora modifiche al limite.
 
