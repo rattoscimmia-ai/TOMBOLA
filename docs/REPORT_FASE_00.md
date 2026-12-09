@@ -22,4 +22,4 @@ Nel corso delle verifiche di sviluppo non sono state eseguite prove sul PC azien
 ## Collaudo aziendale e chiusura
 L'utente ha comunicato il 09/12/2026 P01–P08 tutti PASS, nessuna anomalia e approvazione formale del gate e della chiusura della Fase 00. Lo sviluppatore non ha osservato direttamente il collaudo; data effettiva, browser/versioni e hash del file effettivamente provato non sono stati comunicati. Vedere `PORTABILITY_TEST.md`.
 
-Gate del PoC: APPROVATO. La Fase 01 non è stata avviata e attende nuova istruzione esplicita. Il collaudo finale della futura build resta necessario.
+Gate del PoC: APPROVATO. Al momento della chiusura della Fase 00 la Fase 01 non era ancora stata avviata; per lo stato corrente vedere `STATUS.md`. Il collaudo finale della futura build resta necessario.

@@ -5,7 +5,7 @@ Baseline di progettazione v1.0 · 9 dicembre 2026 · Bioggio Pharma Manufacture
 Applicazione aziendale per una tombola tradizionale con cartelle cartacee, console organizzatore e tabellone pubblico. Circa 40 partecipanti, quantità di cartelle variabile. Sviluppo con Codex Cloud e repository privato `rattoscimmia-ai/TOMBOLA`; il prodotto finale resta locale e offline.
 
 ## Stato e ripresa del lavoro
-La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 è stata avviata su richiesta: la build architetturale è pronta per revisione, non formalmente approvata. La Fase 02 richiede autorizzazione esplicita.
+La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 è chiusa e formalmente approvata: l'utente ha comunicato A01–A08 PASS, nessuna anomalia e revisione tecnica indipendente favorevole; vedere `docs/COLLAUDO_FASE_01.md`. La Fase 02 non è avviata e richiede autorizzazione esplicita.
 
 Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere il lavoro. `PROMPT_CODEX_FASE_00.md` è una consegna storica, non un'istruzione per ripetere la fase.
 
@@ -17,7 +17,9 @@ Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere i
 - `docs/ACCEPTANCE_CRITERIA.md`: criteri di accettazione e collaudi.
 - `docs/ROADMAP.md`: fasi, gate e deliverable.
 - `docs/DECISION_LOG.md`: decisioni approvate, proposte e punti aperti.
-- `docs/PORTABILITY_TEST.md`: scheda prova sul PC aziendale.
+- `docs/PORTABILITY_TEST.md`: scheda prova della Fase 00 sul PC aziendale.
+- `docs/COLLAUDO_FASE_01.md`: esiti comunicati e approvazione della Fase 01.
+- `docs/ARCHITECTURE.md` e `docs/REPORT_FASE_01.md`: architettura, verifiche e limiti.
 - `assets/`: logo originale e due mockup approvati come riferimento estetico, non cartelle valide da usare.
 
 Le directory `src`, `tests` e `dist` contengono anche i sorgenti e i test della Fase 01 e la build di sviluppo `dist/TOMBOLA.html`, non utilizzabile per giocare. `dist/TOMBOLA_POC.html` è dimostrativo, non è l'applicazione definitiva.
