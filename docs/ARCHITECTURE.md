@@ -4,7 +4,7 @@ Stato: Fase 01 chiusa e formalmente approvata dall'utente dopo A01–A08 PASS e 
 
 ## Aggiornamento Fase 02
 
-La Fase 02 introduce `src/phase02/cards.js`, validazione matematica, riserve e `schemaVersion: 2`; la descrizione dettagliata, la migrazione dal formato Fase 01 e i limiti sono in `CARD_GENERATOR.md`. Le sezioni seguenti descrivono la base storica della Fase 01, salvo dove indicato.
+La Fase 02 introduce `src/phase02/cards.js`, validazione matematica, riserve e `schemaVersion: 3`; la descrizione dettagliata, la migrazione dal formato Fase 01 e i limiti sono in `CARD_GENERATOR.md`. Le sezioni seguenti descrivono la base storica della Fase 01, salvo dove indicato.
 
 ## Struttura e contratti
 
@@ -41,7 +41,7 @@ Un heartbeat rileva chiusura e disconnessione; il popup bloccato è segnalato e 
 
 ## Persistenza e recupero (base Fase 01; per v2 vedere CARD_GENERATOR.md)
 
-`localStorage` è best effort, con lettura e scrittura protette e avvisi; dopo ogni sostituzione valida lo store tenta il salvataggio. Lo stato iniziale non sovrascrive un eventuale dato corrotto o non leggibile. Backup JSON `{format:'TOMBOLA_BACKUP',version:1,state}` con controlli rigorosi prima della conferma e della sostituzione. Versioni future o dati invalidi sono rifiutati, senza perdita dello stato corrente. Nella Fase 01 la migrazione non era implementata; la Fase 02 introduce la migrazione esplicita descritta sotto. L'adeguatezza dell'attuale limite di importazione di 5 MB sarà verificata in Fase 09. La scrittura automatica non implica persistenza garantita. Il backup esplicito usa il download nativo e il file picker. Il formato PoC della Fase 00 è separato e non importabile nella build architetturale. La build Fase 02 applica migrazione esplicita v1→v2 per i soli dati senza cartelle, come descritto in `CARD_GENERATOR.md`.
+`localStorage` è best effort, con lettura e scrittura protette e avvisi; dopo ogni sostituzione valida lo store tenta il salvataggio. Lo stato iniziale non sovrascrive un eventuale dato corrotto o non leggibile. Backup JSON `{format:'TOMBOLA_BACKUP',version:1,state}` con controlli rigorosi prima della conferma e della sostituzione. Versioni future o dati invalidi sono rifiutati, senza perdita dello stato corrente. Nella Fase 01 la migrazione non era implementata; la Fase 02 introduce la migrazione esplicita descritta sotto. L'adeguatezza dell'attuale limite di importazione di 5 MB sarà verificata in Fase 09. La scrittura automatica non implica persistenza garantita. Il backup esplicito usa il download nativo e il file picker. Il formato PoC della Fase 00 è separato e non importabile nella build architetturale. La build Fase 02 applica migrazione esplicita v1→v3 per i soli dati senza cartelle e v2→v3 per dati validi, come descritto in `CARD_GENERATOR.md`.
 
 ## Build e test
 

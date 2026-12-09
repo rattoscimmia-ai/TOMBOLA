@@ -49,5 +49,10 @@ I mockup sono stati approvati come direzione visiva, non come dati matematici. I
 - Fase 09: verificare l'adeguatezza del limite di importazione dei backup di 5 MB, senza decidere ora modifiche al limite.
 
 ## Scelte tecniche — Fase 02
-- Generatore a flusso massimo e backtracking limitato, controlli indipendenti e schema privato versione 2; migrazione esplicita dei soli backup Fase 01 privi di cartelle/serie.
+- Generatore a flusso massimo e backtracking limitato, controlli indipendenti e schema privato versione 3; migrazione esplicita dei backup Fase 01 privi di cartelle/serie e dei backup v2 validi. Provenienza della partita preservata o indicata come non determinata.
 - Modifiche alle cartelle bloccate in presenza di una partita come protezione temporanea; politica operativa aperta per la Fase 04. Il limite backup di 5 MB resta da valutare nella Fase 09.
+
+## Correzioni di revisione Fase 02
+- F02-R01: esportazione preliminare e azzeramento esplicito per partita dimostrativa Fase 01 o partita con provenienza non determinata; recupero del contenuto locale non migrabile con export originale e reset confermato. Nessuna nuova regola di gioco.
+- F02-R02: limite tecnico 1.000 per operazione, stima prudenziale rispetto ai 5.000.000 byte di backup e paginazione a 50; il limite backup resta da valutare in Fase 09.
+- F02-R03: dopo ogni emissione la quantità diretta è vuota; ogni emissione richiede conferma. I valori 40 × 3 rimangono proposti per la preparazione iniziale.
