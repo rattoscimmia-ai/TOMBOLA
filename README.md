@@ -5,7 +5,7 @@ Baseline di progettazione v1.0 · 9 dicembre 2026 · Bioggio Pharma Manufacture
 Applicazione aziendale per una tombola tradizionale con cartelle cartacee, console organizzatore e tabellone pubblico. Circa 40 partecipanti, quantità di cartelle variabile. Sviluppo con Codex Cloud e repository privato `rattoscimmia-ai/TOMBOLA`; il prodotto finale resta locale e offline.
 
 ## Stato e ripresa del lavoro
-La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 non è iniziata e richiede una nuova istruzione esplicita dell'utente.
+La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 è stata avviata su richiesta: la build architetturale è pronta per revisione, non formalmente approvata. La Fase 02 richiede autorizzazione esplicita.
 
 Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere il lavoro. `PROMPT_CODEX_FASE_00.md` è una consegna storica, non un'istruzione per ripetere la fase.
 
@@ -20,7 +20,11 @@ Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere i
 - `docs/PORTABILITY_TEST.md`: scheda prova sul PC aziendale.
 - `assets/`: logo originale e due mockup approvati come riferimento estetico, non cartelle valide da usare.
 
-Le directory `src`, `tests` e `dist` contengono i sorgenti, i test e il PoC della Fase 00. `dist/TOMBOLA_POC.html` è dimostrativo, non è l'applicazione definitiva.
+Le directory `src`, `tests` e `dist` contengono anche i sorgenti e i test della Fase 01 e la build di sviluppo `dist/TOMBOLA.html`, non utilizzabile per giocare. `dist/TOMBOLA_POC.html` è dimostrativo, non è l'applicazione definitiva.
 
 ## Distribuzione attesa
 Architettura finale approvata: un solo file `dist/TOMBOLA.html` completamente autonomo, apribile con doppio clic nel browser già presente, senza installazione, rete o servizi. Qualunque incompatibilità con policy aziendali va documentata; nessuna soluzione può aggirarle o garantire compatibilità universale. Nessun cambio di architettura senza approvazione.
+
+## Build e test di sviluppo
+
+`python3 src/phase01/build.py` produce `dist/TOMBOLA.html`; `node --test tests/architecture.test.cjs` esegue i test architetturali. Python e Node servono solo nello sviluppo. Dettagli in `docs/ARCHITECTURE.md` e `docs/REPORT_FASE_01.md`.

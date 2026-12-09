@@ -32,3 +32,9 @@ I mockup sono stati approvati come direzione visiva, non come dati matematici. I
 - PoC con `window.open` e `postMessage`, controllo della finestra sorgente, snapshot pubblico e handshake ripetuto; `targetOrigin='*'` per origine file potenzialmente opaca. Il gate del PoC è approvato; l'implementazione finale deve rispettare i requisiti e ripetere le verifiche.
 - Backup JSON versionato specifico del PoC e storage locale best effort; non è il formato finale approvato. Nessun audio o voce nella prova.
 - Nessuna nuova regola di gioco è stata approvata. Si veda `REPORT_FASE_00.md` per evidenze e limiti; l'approvazione del gate è registrata in D14.
+
+## Scelte tecniche — Fase 01, non nuove regole di gioco
+- Modello privato versione 1, build da moduli in HTML unico, proiezione pubblica a whitelist e protocollo `postMessage` versione 1; schema e dettagli in `ARCHITECTURE.md`.
+- Storage best effort e backup JSON versionato separato dal PoC; nessuna migrazione automatica di formati sconosciuti.
+- Ripristino dopo riavvio console: riaprire manualmente il tabellone e inviare uno snapshot dello stato recuperato. Compatibilità e comportamento della nuova build richiedono prove reali.
+- Non sono state approvate nuove regole di gioco né la Fase 01.

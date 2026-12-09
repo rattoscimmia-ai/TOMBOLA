@@ -1,1 +1,1 @@
-`TOMBOLA_POC.html` è la prova tecnica autonoma della Fase 00, approvata dall'utente dopo il collaudo aziendale comunicato. Non è l'applicazione definitiva; l'HTML finale richiederà un nuovo collaudo.
+`TOMBOLA_POC.html` è il riferimento storico della Fase 00 approvata. `TOMBOLA.html` è una build architetturale di sviluppo, non utilizzabile per una partita reale. Entrambi sono autonomi; il collaudo finale della futura applicazione resta necessario.

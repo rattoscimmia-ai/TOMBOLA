@@ -1,1 +1,1 @@
-Sorgenti del solo PoC fase 00. Da questa cartella progetto: `python3 src/build.py`. Python serve soltanto per la build sul computer di sviluppo; il file `dist/TOMBOLA_POC.html` non richiede Python né altri file a runtime.
+Sorgenti storici del PoC in questa cartella: `python3 src/build.py` li ricostruisce in `dist/TOMBOLA_POC.html`. Sorgenti architetturali Fase 01 in `src/phase01/`: `python3 src/phase01/build.py` produce `dist/TOMBOLA.html`. Python è richiesto solo nello sviluppo. Vedere `docs/ARCHITECTURE.md`.
