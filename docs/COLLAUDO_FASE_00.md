@@ -1,5 +1,7 @@
 # Fase 00 — guida pratica al collaudo aziendale
 
+**Scheda procedurale conservata come riferimento.** L'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione del gate; risultati registrati in `PORTABILITY_TEST.md`. Le caselle sottostanti sono la checklist originale e non rappresentano lo stato del collaudo.
+
 Il file `dist/TOMBOLA_POC.html` è una prova tecnica: non è una tombola utilizzabile per una partita. Le cartelle sono dimostrative, non sono un set valido per il gioco. Non contiene audio o voce; il loro funzionamento non è necessario alla prova.
 
 ## Preparazione
@@ -17,4 +19,4 @@ Il file `dist/TOMBOLA_POC.html` è una prova tecnica: non è una tombola utilizz
 - [ ] **P07** Selezionare «Stampa 6 cartelle DEMO», scegliere A4 e verificare anteprima: sei riquadri, logo, titolo, griglie e dicitura DEMO leggibili, senza tagli. Se disponibile, provare «Salva come PDF» e aprire il risultato; se possibile provare una stampa fisica. Annotare stampante, scala e anomalie. Non installare componenti.
 - [ ] **P08** Questo PoC non usa audio o voce: verificare che si possa svolgere la prova in silenzio e senza permessi aggiuntivi. Le eventuali funzioni sonore future richiederanno una verifica specifica offline.
 
-Segnare PASS, FAIL o NV (non verificato) per ciascun punto, con evidenze e limitazioni in `PORTABILITY_TEST.md`. Comunicare i risultati e attendere l'approvazione esplicita del gate prima della fase 01. Non considerare come PASS un'operazione non osservata.
+Per futuri collaudi segnare PASS, FAIL o NV (non verificato), con evidenze e limitazioni. Non considerare come PASS un'operazione non osservata. Il gate del PoC è già approvato; P01–P08 devono essere ripetuti sulla build finale.

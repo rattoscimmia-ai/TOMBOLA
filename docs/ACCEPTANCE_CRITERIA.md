@@ -1,6 +1,6 @@
 # Criteri di accettazione
 
-Stati iniziali: NON ESEGUITO. Per ciascun test annotare ambiente, procedura, risultato, evidenza ed eventuali anomalie. I test locali automatici non sostituiscono l'accettazione sul PC aziendale.
+Per ciascun test annotare ambiente, procedura, risultato, evidenza ed eventuali anomalie quando disponibili. I test locali automatici non sostituiscono l'accettazione sul PC aziendale. Per AC-00 l'utente ha comunicato P01–P08 PASS e nessuna anomalia; dettagli e approvazione in `PORTABILITY_TEST.md`. Gli altri criteri restano da verificare nelle rispettive fasi.
 
 ## AC-00 — Gate portabilità (obbligatorio prima della fase 01)
 - P01: copiare unico `TOMBOLA_POC.html` su PC Windows aziendale, utente standard; doppio clic, avvio nel browser esistente da `file://`, senza prompt di installazione o admin.
@@ -11,7 +11,7 @@ Stati iniziali: NON ESEGUITO. Per ciascun test annotare ambiente, procedura, ris
 - P06: esportare backup JSON tramite download nativo, importarlo con file picker in sessione pulita; stato identico, import invalido rifiutato. Nessun accesso a cartelle protette. Test copia backup a un altro percorso.
 - P07: aprire dialogo stampa, A4, 6 riquadri con griglia demo, logo, senza clipping, verificare Salva come PDF (se disponibile) e stampa reale. Nessuna installazione.
 - P08: audio/voce opzionale solo offline; se indisponibile, gioco comunque operativo. Confermare che nessun permesso o modifica IT sia richiesto.
-Gate: tutti i requisiti indispensabili devono passare sul PC aziendale; eventuali limitazioni accettate esplicitamente dall'utente, oppure redesign conforme. Se non verificato, non passare a 01.
+Gate Fase 00: APPROVATO formalmente dall'utente sulla base dei PASS comunicati. L'approvazione riguarda il PoC e non sostituisce il collaudo della build finale; ripetere P01–P08 nella fase 10. Eventuali limitazioni future richiedono accettazione esplicita o redesign conforme.
 
 ## AC-02/03 — Cartelle e stampa
 - Quantità 1, 5, 6, 7, 40, 120 e altre quantità ragionevoli; esattamente il numero richiesto emesso/attivo, ogni cartella valida secondo GAME_RULES; ogni serie completa copre 1–90 una volta; nessun duplicato. Eseguire test ripetuti su molte serie e seed.

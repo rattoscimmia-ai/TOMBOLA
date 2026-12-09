@@ -1,7 +1,8 @@
 # Stato progetto
 
-- Fase corrente: 00 — PoC tecnico realizzato; collaudo aziendale ancora da eseguire.
-- File: `dist/TOMBOLA_POC.html`.
-- Gate: NON VERIFICATO / NON APPROVATO. Fase 01 non iniziata.
-- Esiti, ambiente e limitazioni: `docs/REPORT_FASE_00.md`.
-- Prossimo passo: P01–P08 sul PC aziendale con `docs/COLLAUDO_FASE_00.md`, registrazione in `docs/PORTABILITY_TEST.md` e approvazione esplicita dell'utente.
+- Fase 00: CHIUSA. L'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate; vedere `PORTABILITY_TEST.md`.
+- Gate di portabilità del PoC: APPROVATO. Non equivale al collaudo della build finale.
+- Architettura finale confermata: unico `TOMBOLA.html` autonomo, offline e avviabile con doppio clic, senza installazioni o servizi sul PC aziendale.
+- Gestione dello sviluppo: Codex Cloud e repository GitHub privato `rattoscimmia-ai/TOMBOLA`.
+- Fase 01: NON INIZIATA; attendere nuova istruzione esplicita dell'utente.
+- PoC: `dist/TOMBOLA_POC.html`, SHA-256 `d05459b04788bbded112acc28156378221a94d7ca2cff05431fd11a52e33e7ba`.

@@ -9,8 +9,8 @@ Data: 09/12/2026. Ambiente di sviluppo: Debian GNU/Linux 13, Chromium 156.0.8078
 - Ispezione statica dei sorgenti per URL HTTP, script esterni, import CSS, fetch, XHR e service worker: nessuna occorrenza trovata.
 - `NODE_PATH=/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules node tests/poc.cjs`: NON ESEGUITO fino in fondo. Navigazione `file://` rifiutata all'avvio con `net::ERR_BLOCKED_BY_ADMINISTRATOR` dalla policy di Chromium dell'ambiente. Nessuna modifica alle policy tentata. Lo script resta disponibile per ambienti di sviluppo compatibili, con Chromium e Playwright già presenti; non è necessario sul PC di destinazione.
 
-## Limiti e test non eseguiti
-Nessuna prova sul PC aziendale, su Windows, Edge o Google Chrome; nessuna prova effettiva di doppio clic, popup/handshake/snapshot da `file://`, riapertura, schermata estesa, fullscreen, persistenza da file, export/download, stampa/PDF o stampa fisica. L'ambiente di sviluppo blocca anche fullscreen e stampa tramite policy. Le funzioni di comunicazione e backup sono implementate, ma devono essere collaudate empiricamente. L'esecuzione in `about:blank` non prova il comportamento di origini `file://` né il layout stampato. I dati in memoria e nel backup sono esclusivamente dimostrativi; la casualità è sufficiente per la simulazione e non è il generatore finale. Audio e voce non implementati. Il ripristino automatico non è garantito tra percorsi/profili; usare il backup esplicito. Le cartelle non sono un set da gioco.
+## Limiti delle verifiche nell’ambiente di sviluppo
+Nel corso delle verifiche di sviluppo non sono state eseguite prove sul PC aziendale, su Windows, Edge o Google Chrome, né prove effettive di doppio clic, popup/handshake/snapshot da `file://`, riapertura, schermo esteso, fullscreen, persistenza da file, export/download o stampa/PDF e stampa fisica. L'ambiente di sviluppo blocca anche fullscreen e stampa tramite policy. Le funzioni di comunicazione e backup sono state implementate nel PoC; successivamente l’utente ha comunicato i risultati del collaudo aziendale, riportati sotto. L'esecuzione in `about:blank` non prova il comportamento di origini `file://` né il layout stampato. I dati in memoria e nel backup sono esclusivamente dimostrativi; la casualità è sufficiente per la simulazione e non è il generatore finale. Audio e voce non implementati. Il ripristino automatico non è garantito tra percorsi/profili; usare il backup esplicito. Le cartelle non sono un set da gioco.
 
 ## File creati/modificati
 - `src/template.html`, `src/style.css`, `src/app.js`, `src/build.py`: sorgenti e build.
@@ -19,4 +19,7 @@ Nessuna prova sul PC aziendale, su Windows, Edge o Google Chrome; nessuna prova 
 - `docs/COLLAUDO_FASE_00.md`, `docs/REPORT_FASE_00.md`, `docs/STATUS.md`, `docs/DECISION_LOG.md`, `docs/PORTABILITY_TEST.md` e README delle directory: guida, esiti e stato.
 - Documenti e asset originali mantenuti nel pacchetto.
 
-Gate: NON VERIFICATO / NON APPROVATO. Prossimo passo: eseguire P01–P08 sul PC aziendale e comunicare risultati e approvazione esplicita. Nessuna fase 01 avviata.
+## Collaudo aziendale e chiusura
+L'utente ha comunicato il 09/12/2026 P01–P08 tutti PASS, nessuna anomalia e approvazione formale del gate e della chiusura della Fase 00. Lo sviluppatore non ha osservato direttamente il collaudo; data effettiva, browser/versioni e hash del file effettivamente provato non sono stati comunicati. Vedere `PORTABILITY_TEST.md`.
+
+Gate del PoC: APPROVATO. La Fase 01 non è stata avviata e attende nuova istruzione esplicita. Il collaudo finale della futura build resta necessario.

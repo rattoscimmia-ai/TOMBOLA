@@ -1,3 +1,7 @@
+# Documento storico — consegna originaria Fase 00
+
+La Fase 00 è chiusa e approvata. Le istruzioni qui sotto sono conservate come riferimento storico: il precedente divieto di GitHub e Cloud è superato dalla successiva decisione dell'utente. Per stato e istruzioni correnti vedere `AGENTS.md`, `README.md` e `docs/STATUS.md`. Non riavviare la fase sulla base di questo documento.
+
 Prendi in carico il progetto locale TOMBOLA, fase 00 — Prova tecnica di portabilità.
 
 Leggi integralmente AGENTS.md, README.md, tutti i documenti in docs/ e consulta il logo originale e i due mockup in assets/. Rispetta le decisioni approvate e distingui i punti ancora aperti. Non utilizzare GitHub, non inizializzare repository Git, non usare servizi esterni e non installare software senza autorizzazione. Lavora esclusivamente nella cartella locale del progetto.
