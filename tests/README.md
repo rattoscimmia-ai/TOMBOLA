@@ -1,0 +1,1 @@
+Test di sviluppo: consultare `docs/REPORT_FASE_00.md` per comandi, risultati e limiti. Richiedono Node, Playwright e Chromium già disponibili nel proprio ambiente di sviluppo e non servono all'utente finale. Modificare il percorso Chromium nei test se necessario. Non modificare policy per eseguire i test.

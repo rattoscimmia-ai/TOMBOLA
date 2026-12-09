@@ -1,1 +1,26 @@
-# TOMBOLA
+# TOMBOLA — Handover per Codex
+
+Baseline di progettazione v1.0 · 9 dicembre 2026 · Bioggio Pharma Manufacture
+
+Applicazione aziendale per una tombola tradizionale con cartelle cartacee, console organizzatore e tabellone pubblico. Circa 40 partecipanti, quantità di cartelle variabile. Sviluppo con Codex Cloud e repository privato `rattoscimmia-ai/TOMBOLA`; il prodotto finale resta locale e offline.
+
+## Stato e ripresa del lavoro
+La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 non è iniziata e richiede una nuova istruzione esplicita dell'utente.
+
+Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere il lavoro. `PROMPT_CODEX_FASE_00.md` è una consegna storica, non un'istruzione per ripetere la fase.
+
+## Fonti del progetto
+- `docs/PROJECT_BRIEF.md`: obiettivo, vincoli e perimetro.
+- `docs/REQUIREMENTS.md`: requisiti funzionali e logiche operative.
+- `docs/GAME_RULES.md`: regole matematiche e regole di gioco, incluse decisioni ancora da confermare.
+- `docs/DESIGN_GUIDELINES.md`: stile approvato e correzioni obbligatorie ai mockup.
+- `docs/ACCEPTANCE_CRITERIA.md`: criteri di accettazione e collaudi.
+- `docs/ROADMAP.md`: fasi, gate e deliverable.
+- `docs/DECISION_LOG.md`: decisioni approvate, proposte e punti aperti.
+- `docs/PORTABILITY_TEST.md`: scheda prova sul PC aziendale.
+- `assets/`: logo originale e due mockup approvati come riferimento estetico, non cartelle valide da usare.
+
+Le directory `src`, `tests` e `dist` contengono i sorgenti, i test e il PoC della Fase 00. `dist/TOMBOLA_POC.html` è dimostrativo, non è l'applicazione definitiva.
+
+## Distribuzione attesa
+Architettura finale approvata: un solo file `dist/TOMBOLA.html` completamente autonomo, apribile con doppio clic nel browser già presente, senza installazione, rete o servizi. Qualunque incompatibilità con policy aziendali va documentata; nessuna soluzione può aggirarle o garantire compatibilità universale. Nessun cambio di architettura senza approvazione.

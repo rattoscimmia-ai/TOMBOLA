@@ -1,0 +1,34 @@
+# Decision log — baseline 09/12/2026
+
+## Approvate
+| ID | Decisione |
+|---|---|
+| D01 | Nome/titolo unicamente TOMBOLA. No Corporate Christmas Edition, Powered by Rattoscimmia o TOMBOLA AZIENDALE. |
+| D02 | Logo originale aziendale, lime/tortora/bianco, Natale minimale, mockup come riferimento. |
+| D03 | Circa 40 persone; quantità automatica in base alle cartelle generate per stampa; nessun limite fisso a 120. |
+| D04 | Cartelle tradizionali, univoche, numerate; 6 per A4; serie complete da 90 numeri; PDF e ristampa. |
+| D05 | Opzione C: estrazione fisica e digitale selezionabile. |
+| D06 | Opzione B: rilevamento automatico privato, dichiarazione partecipante e verifica/conferma manuale. Ex aequo rilevati. |
+| D07 | Attivazione automatica delle cartelle generate; aggiunte, ristampa, disattivazione di quelle non distribuite. |
+| D08 | Premi configurabili, categorie classiche e Tombolino opzionale, partite consecutive con stesse cartelle. |
+| D09 | Due finestre, Windows Estendi, spostamento manuale, proiettore fullscreen, sincronizzazione e riapertura. |
+| D10 | Offline, nessuna installazione, amministratore o IT; doppio clic; un HTML autonomo obiettivo vincolante, prova empirica preventiva. |
+| D11 | Sviluppo con Codex Cloud e repository GitHub privato `rattoscimmia-ai/TOMBOLA`, autorizzati dall’utente; sostituisce la precedente scelta di Codex locale senza GitHub. Il prodotto rimane autonomo e offline. |
+| D12 | Salvataggio automatico locale ove possibile e backup esportabile/importabile per portabilità. |
+| D13 | Comandi manuali per estrazione, no timer, annullamento, storico, animazioni sobrie, audio/voce opzionali; baseline operativa presentata prima della conferma di doppio schermo e mantenuta nella progettazione. |
+| D14 | Fase 00 chiusa: l’utente comunica P01–P08 PASS, nessuna anomalia e approva formalmente il gate. |
+| D15 | Architettura finale confermata: un unico `TOMBOLA.html` autonomo, offline e avviabile con doppio clic, senza installazioni o servizi sul PC aziendale. |
+
+## Proposte / non ancora confermate puntualmente
+- Regole di gioco ambigue elencate in GAME_RULES.md (sequenza premi, dichiarazione tardiva, ex aequo e chiusura, riuso cartelle/righe, tombolino, undo dopo conferma, congelamento attive).
+- Quantità non multipla di 6: serie completa interna, emettere solo richieste, conservare resto. Nessun limite arbitrario al numero cartelle; capacità pratica da misurare.
+- Stampa: dialogo nativo PDF come prima scelta, eventuale export PDF diretto da valutare in fase 03; non richiedere componenti installati.
+- Dettagli di protocollo, formato backup, implementazione, accessibilità e layout responsivo sono responsabilità tecnica di Codex, nei vincoli. Le scelte che cambiano l'esperienza o i requisiti richiedono approvazione.
+
+## Evidenze e limiti
+I mockup sono stati approvati come direzione visiva, non come dati matematici. Il collaudo aziendale è stato riferito dall'utente con tutti i test P01–P08 PASS e nessuna anomalia; i dettagli non comunicati non sono ricostruiti. La build finale richiede una nuova verifica P01–P08.
+
+## Scelte tecniche provvisorie — PoC fase 00
+- PoC con `window.open` e `postMessage`, controllo della finestra sorgente, snapshot pubblico e handshake ripetuto; `targetOrigin='*'` per origine file potenzialmente opaca. Il gate del PoC è approvato; l'implementazione finale deve rispettare i requisiti e ripetere le verifiche.
+- Backup JSON versionato specifico del PoC e storage locale best effort; non è il formato finale approvato. Nessun audio o voce nella prova.
+- Nessuna nuova regola di gioco è stata approvata. Si veda `REPORT_FASE_00.md` per evidenze e limiti; l'approvazione del gate è registrata in D14.
