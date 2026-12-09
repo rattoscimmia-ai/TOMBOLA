@@ -18,6 +18,7 @@
 | D13 | Comandi manuali per estrazione, no timer, annullamento, storico, animazioni sobrie, audio/voce opzionali; baseline operativa presentata prima della conferma di doppio schermo e mantenuta nella progettazione. |
 | D14 | Fase 00 chiusa: l’utente comunica P01–P08 PASS, nessuna anomalia e approva formalmente il gate. |
 | D15 | Architettura finale confermata: un unico `TOMBOLA.html` autonomo, offline e avviabile con doppio clic, senza installazioni o servizi sul PC aziendale. |
+| D16 | Fase 01 chiusa e approvata formalmente: l'utente comunica A01–A08 PASS, nessuna anomalia e revisione tecnica indipendente favorevole della PR #2. |
 
 ## Proposte / non ancora confermate puntualmente
 - Regole di gioco ambigue elencate in GAME_RULES.md (sequenza premi, dichiarazione tardiva, ex aequo e chiusura, riuso cartelle/righe, tombolino, undo dopo conferma, congelamento attive).
@@ -32,3 +33,14 @@ I mockup sono stati approvati come direzione visiva, non come dati matematici. I
 - PoC con `window.open` e `postMessage`, controllo della finestra sorgente, snapshot pubblico e handshake ripetuto; `targetOrigin='*'` per origine file potenzialmente opaca. Il gate del PoC è approvato; l'implementazione finale deve rispettare i requisiti e ripetere le verifiche.
 - Backup JSON versionato specifico del PoC e storage locale best effort; non è il formato finale approvato. Nessun audio o voce nella prova.
 - Nessuna nuova regola di gioco è stata approvata. Si veda `REPORT_FASE_00.md` per evidenze e limiti; l'approvazione del gate è registrata in D14.
+
+## Scelte tecniche — Fase 01, non nuove regole di gioco
+- Modello privato versione 1, build da moduli in HTML unico, proiezione pubblica a whitelist e protocollo `postMessage` versione 1; schema e dettagli in `ARCHITECTURE.md`.
+- Storage best effort e backup JSON versionato separato dal PoC; nessuna migrazione automatica di formati sconosciuti.
+- Ripristino attuale dopo riavvio console: riaprire manualmente il tabellone e inviare uno snapshot dello stato recuperato; la gestione del recupero sarà riesaminata in Fase 07.
+- Nessuna nuova regola di gioco è stata approvata. La Fase 01 è stata approvata secondo D16.
+
+## Osservazioni non bloccanti per le fasi successive
+- Fase 02: validazione matematica completa delle cartelle e delle serie.
+- Fase 07: gestione del recupero del tabellone dopo il riavvio della console.
+- Fase 09: verificare l'adeguatezza del limite di importazione dei backup di 5 MB, senza decidere ora modifiche al limite.
