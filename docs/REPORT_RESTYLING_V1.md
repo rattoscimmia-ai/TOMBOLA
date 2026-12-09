@@ -1,5 +1,7 @@
 # Restyling e preparazione unificata — candidata v1.0
 
+> Documento storico riferito alla candidata prima del secondo collaudo. Le decisioni successive su dialoghi, cinque passaggi, ID pubblici e celebrazioni manuali sono in `CORREZIONI_SECONDO_COLLAUDO.md`.
+
 Il lavoro prosegue dalla candidata `09331968b252513cc6f77635ae4b017dc8846383`. La decisione di mantenere il generatore tradizionale è stata approvata dall'utente; lo studio non è stato riaperto. Motore, generatore e schema privato non sono stati riscritti. La versione resta candidata, senza approvazione estetica o funzionale definitiva.
 
 La preparazione offre sei passaggi navigabili: quantità, categorie e disponibilità, premi e foto, generazione, anteprima/stampa, riepilogo e avvio. I campi quantità si conservano spostandosi tra i passaggi; prima dell'avvio si può tornare alla configurazione, aggiungere cartelle o modificare i premi. Le schermate categorie e premi usano la stessa scheda modificabile, con salvataggio per categoria e protezione delle bozze. La generazione resta accessibile anche nel primo passaggio per compatibilità con il flusso precedente.

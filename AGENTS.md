@@ -26,4 +26,9 @@
 ## Regole approvate dopo il primo collaudo della candidata
 - Le disponibilità dei premi sono uniche, limitate o illimitate e si congelano all’avvio; gli spareggi e la distinzione fra validazione e assegnazione sono descritti in `docs/REGOLAMENTO_PREMI.md`. Tutte le Tombole confermate sono escluse dal Tombolino.
 - L’azzeramento delle cartelle deve conservare snapshot storici autonomi. Il generatore tradizionale rimane attivo in seguito allo studio `docs/STUDIO_GENERATORE.md`.
-- Il primo collaudo comunicato riguarda soltanto la baseline identificata in `docs/POST_COLLAUDO_V1.md`; non attribuirlo a build successive. Il secondo collaudo e l’approvazione estetica sono ancora richiesti.
+- Il primo collaudo comunicato riguarda soltanto la baseline identificata in `docs/POST_COLLAUDO_V1.md`; non attribuirlo a build successive. Il secondo collaudo è stato riferito positivo nel perimetro di `docs/CORREZIONI_SECONDO_COLLAUDO.md`; le celebrazioni sono state approvate esteticamente, salvo le modifiche richieste. La nuova candidata attende verifica finale e approvazione al rilascio.
+
+## Decisioni successive al secondo collaudo
+- Sono pubblici gli identificativi delle sole cartelle assegnatarie, compresi nel riepilogo; candidati e perdenti restano privati. Non trasmettere lo stato privato completo.
+- La celebrazione resta attiva fino alla chiusura dalla console; bloccare le operazioni incompatibili. La durata delle vecchie configurazioni è ignorata.
+- Non effettuare merge o rilascio senza approvazione esplicita; il secondo collaudo positivo riguarda soltanto il perimetro comunicato.

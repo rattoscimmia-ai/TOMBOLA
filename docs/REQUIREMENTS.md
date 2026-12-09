@@ -11,7 +11,7 @@
 ## RF-02 Premi
 - Configurare Ambo, Terno, Quaterna, Cinquina, Tombola, Tombolino facoltativo. Abilitazione/disabilitazione per tipologia; nome, descrizione facoltativa, immagine facoltativa locale del premio.
 - Stato premio e assegnazioni per partita; registrare cartelle vincitrici ed ex aequo senza dati nominativi.
-- Visualizzare il premio in palio e le vincite confermate sul tabellone. Non mostrare candidati o verifiche private.
+- Visualizzare il premio in palio e gli ID delle sole cartelle effettivamente premiate sul tabellone; conservare il riepilogo fino all’archiviazione. Non trasmettere candidati, ammessi o perdenti dello spareggio. La celebrazione si chiude esclusivamente dalla console.
 
 ## RF-03 Partita
 - Selezione modalità fisica/digitale a inizio partita. Digitale: estrazione casuale tra numeri residui; fisica: inserimento manuale di intero 1–90, controllo duplicati. Nessun timer di estrazione automatica; un comando esplicito per numero.

@@ -71,3 +71,7 @@ L'utente ha richiesto premio unico, limitato o illimitato per categoria; dichiar
 ## Conferma successiva al primo intervento
 
 L'utente ha approvato il mantenimento del generatore tradizionale sulla base dello studio già svolto e ha richiesto la conclusione del restyling e della preparazione unificata. Questa conferma non costituisce approvazione della nuova build né del suo aspetto estetico.
+
+## Decisioni dopo il secondo collaudo
+
+La riservatezza precedente è superata per gli ID delle sole cartelle assegnatarie, ora pubblici anche nel riepilogo. Candidati e perdenti rimangono riservati. Le celebrazioni non hanno scadenza e sono chiuse dalla console; il precedente parametro di durata è ignorato. Le stelle animate inferiori delle celebrazioni sono eliminate, quelle superiori conservate. Dettagli ed esito del collaudo in `CORREZIONI_SECONDO_COLLAUDO.md`.

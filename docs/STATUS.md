@@ -15,3 +15,7 @@ Il primo collaudo pratico della baseline `1ba398b0ecec779ec8981363e3291accdb6676
 ## Restyling successivo
 
 La preparazione in sei passaggi e la revisione grafica della candidata sono documentate in `REPORT_RESTYLING_V1.md`. Il primo collaudo comunicato resta riferito alla baseline precedente; la nuova build richiede il secondo collaudo e l'approvazione estetica e funzionale dell'utente. Nessun merge o rilascio definitivo autorizzato.
+
+## Secondo collaudo e correzioni
+
+L'utente ha comunicato l'esito positivo nel perimetro documentato in `CORREZIONI_SECONDO_COLLAUDO.md` e ha approvato esteticamente le celebrazioni, con le modifiche puntuali richieste. La nuova candidata richiede la breve verifica finale e l'approvazione esplicita prima del rilascio.
