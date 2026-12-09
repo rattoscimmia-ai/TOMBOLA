@@ -1,6 +1,6 @@
 /* Interfacce previste, senza implementazioni o regole di gioco anticipate. */
 T.contracts = Object.freeze({
- cards:'Fase 02: generazione, aggiunta e stato di attivazione delle cartelle.',
+ cards:'Fase 02: T.cards valida, genera ed emette cartelle; stampa e regole di gioco restano separate.',
  game:'Fase 04: estrazioni, annullamento e pausa secondo le regole approvate.',
  wins:'Fase 05: individuazione privata e conferma delle vincite.',
  prizes:'Fase 06: configurazione e presentazione dei premi.',

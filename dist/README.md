@@ -1,1 +1,1 @@
-`TOMBOLA_POC.html` è il riferimento storico della Fase 00 approvata. `TOMBOLA.html` è una build architetturale di sviluppo, non utilizzabile per una partita reale. Entrambi sono autonomi; il collaudo finale della futura applicazione resta necessario.
+`TOMBOLA_POC.html` è il riferimento storico della Fase 00. `TOMBOLA.html` è candidata v1.0, in attesa del collaudo finale aziendale.

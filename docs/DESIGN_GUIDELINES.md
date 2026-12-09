@@ -8,7 +8,7 @@
 
 ## Riferimenti
 - `assets/mockup_tabellone.png`: composizione widescreen 16:9, logo sopra titolo, grande ultimo numero a sinistra, griglia a destra, cronologia/contatore, fascia premi. Adattare dinamicamente senza ritagli e senza distrarre dalla griglia. Distinguere ultimo estratto, già estratti e residui con contrasto e indicatori non esclusivamente cromatici. Proiettore 16:9 e risoluzioni più piccole da testare.
-- `assets/mockup_cartelle.png`: riferimento estetico per sei cartelle A4, due colonne × tre righe; ogni cartella deve avere logo, titolo TOMBOLA, ID e griglia ben leggibile. Eliminare intestazioni/sottotitoli superflui, garantire 5 numeri per riga e stampa senza spreco d'inchiostro. Spazio per segnare numeri e margini/linee taglio. Non usare le griglie dei mockup: sono immagini dimostrative e possono avere numeri/regole errati.
+- `assets/mockup_cartelle.png`: riferimento storico estetico; la decisione più recente richiede tre cartelle A4 a tutta larghezza, una colonna × tre righe; ogni cartella deve avere logo, titolo TOMBOLA, ID e griglia ben leggibile. Eliminare intestazioni/sottotitoli superflui, garantire 5 numeri per riga e stampa senza spreco d'inchiostro. Spazio per segnare numeri e margini/linee taglio. Non usare le griglie dei mockup: sono immagini dimostrative e possono avere numeri/regole errati.
 - Console: stessa palette, pulsante estrazione molto evidente, controlli privati, stato tabellone, candidato/i e verifica, cronologia, premio corrente. Funzione prima della decorazione.
 - Vincita confermata: breve overlay celebrativo, nome premio e categoria; possibilità di tornare al tabellone. Foto del premio se caricata, senza deformazione.
 

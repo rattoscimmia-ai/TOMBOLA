@@ -16,7 +16,7 @@ Gate Fase 00: APPROVATO formalmente dall'utente sulla base dei PASS comunicati. 
 ## AC-02/03 — Cartelle e stampa
 - Quantità 1, 5, 6, 7, 40, 120 e altre quantità ragionevoli; esattamente il numero richiesto emesso/attivo, ogni cartella valida secondo GAME_RULES; ogni serie completa copre 1–90 una volta; nessun duplicato. Eseguire test ripetuti su molte serie e seed.
 - Aggiunta cartelle mantiene ID e contenuto preesistenti; ristampa identica, nessuna nuova cartella; disattivazione aggiorna rilevamento; backup ripristina mapping ID → griglia.
-- 120 cartelle → 20 fogli A4; 7 → 2 fogli, nessun riquadro extra attivo. Nessun taglio di griglia, ID o logo; leggibilità fisica dopo ritaglio. Verificare PDF e stampa effettiva.
+- 120 cartelle → 40 fogli A4; 7 → 3 fogli, nessun riquadro extra attivo. Nessun taglio di griglia, ID o logo; leggibilità fisica dopo ritaglio. Verificare PDF e stampa effettiva.
 
 ## AC-04/05 — Motore e vincite
 - Digitale: 90 estrazioni tutte distinte 1–90; comando 91 bloccato. Manuale: 0, 91, decimali, stringhe, duplicati rifiutati senza mutazione. Undo ripristina numero disponibile e stato.

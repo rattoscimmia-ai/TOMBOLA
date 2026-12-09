@@ -1,26 +1,15 @@
-/* Stato privato versionato: la validazione non implementa le regole di gioco. */
+/* Stato privato v3: provenienza esplicita delle partite delle versioni precedenti. */
 T.model = (() => {
-  const keys = (o, k) => o !== null && typeof o === 'object' && !Array.isArray(o) && Object.keys(o).sort().join('|') === [...k].sort().join('|');
-  const str = v => typeof v === 'string' && v.length <= 500;
-  const id = v => str(v) && v.length > 0;
-  const num = n => Number.isInteger(n) && n >= 1 && n <= 90;
-  const unique = a => new Set(a).size === a.length;
-  const arr = (a, f) => Array.isArray(a) && a.length <= 100000 && a.every(f);
-  const draws = a => arr(a, num) && a.length <= 90 && unique(a);
-  const prize = p => keys(p,['id','category','name','enabled']) && id(p.id) && str(p.category) && str(p.name) && typeof p.enabled === 'boolean';
-  const win = w => keys(w,['cardId','prizeId','drawIndex','confirmed']) && id(w.cardId) && id(w.prizeId) && Number.isInteger(w.drawIndex) && w.drawIndex >= 0 && w.drawIndex <= 90 && typeof w.confirmed === 'boolean';
-  const game = g => keys(g,['id','draws','paused','wins']) && id(g.id) && draws(g.draws) && typeof g.paused === 'boolean' && arr(g.wins, win);
-  const series = s => keys(s,['id','cardIds']) && id(s.id) && arr(s.cardIds,id) && unique(s.cardIds);
-  const card = c => keys(c,['id','seriesId','active','grid']) && id(c.id) && id(c.seriesId) && typeof c.active === 'boolean' && Array.isArray(c.grid) && c.grid.length === 3 && c.grid.every(r => Array.isArray(r) && r.length === 9 && r.every(n => n === null || num(n)));
-  function initial() { return {schemaVersion:1,event:{name:''},series:[],cards:[],game:null,prizes:[],settings:{sound:false,voice:false},history:[]}; }
-  function valid(s) {
-    if (!keys(s,['schemaVersion','event','series','cards','game','prizes','settings','history']) || s.schemaVersion !== 1 || !keys(s.event,['name']) || !str(s.event.name) || !arr(s.series,series) || !arr(s.cards,card) || !(s.game === null || game(s.game)) || !arr(s.prizes,prize) || !keys(s.settings,['sound','voice']) || typeof s.settings.sound !== 'boolean' || typeof s.settings.voice !== 'boolean' || !arr(s.history,game)) return false;
-    if (![s.series,s.cards,s.prizes,s.history].every(a => unique(a.map(x => x.id)))) return false;
-    const cardMap = new Map(s.cards.map(c => [c.id,c]));
-    const seriesMap = new Map(s.series.map(x => [x.id,new Set(x.cardIds)]));
-    if (s.series.some(x => x.cardIds.some(cid => !cardMap.has(cid) || cardMap.get(cid).seriesId !== x.id)) || s.cards.some(c => !seriesMap.has(c.seriesId) || !seriesMap.get(c.seriesId).has(c.id))) return false;
-    const prizeIds = new Set(s.prizes.map(p => p.id));
-    return [s.game,...s.history].filter(Boolean).every(g => g.wins.every(w => cardMap.has(w.cardId) && prizeIds.has(w.prizeId) && w.drawIndex <= g.draws.length));
-  }
-  return {initial,valid,keys,draws};
+ const keys=T.legacyModel.keys, draws=T.legacyModel.draws;
+ function initial(){return {schemaVersion:3,event:{name:''},series:[],cards:[],requestedTotal:0,game:null,gameOrigin:null,prizes:[],settings:{sound:false,voice:false},history:[]};}
+ function validV2(s){
+  if(!keys(s,['schemaVersion','event','series','cards','requestedTotal','game','prizes','settings','history'])||s.schemaVersion!==2||!T.cards.validSet(s.series,s.cards,s.requestedTotal))return false;
+  const legacy={schemaVersion:1,event:s.event,series:s.series,cards:s.cards.map(c=>({id:c.id,seriesId:c.seriesId,active:c.status==='attiva',grid:c.grid})),game:s.game,prizes:s.prizes,settings:s.settings,history:s.history};
+  return T.legacyModel.valid(legacy);
+ }
+ function valid(s){if(!keys(s,['schemaVersion','event','series','cards','requestedTotal','game','gameOrigin','prizes','settings','history'])||s.schemaVersion!==3)return false;if(s.game===null ? s.gameOrigin!==null : !['fase01-demo','non-determinata'].includes(s.gameOrigin))return false;const {gameOrigin,...base}=s;return validV2({...base,schemaVersion:2});}
+ function migrateV1(s){if(!T.legacyModel.valid(s)||s.cards.length||s.series.length)throw Error('Backup Fase 01 con cartelle non migrabile automaticamente.');const next={...s,schemaVersion:3,requestedTotal:0,gameOrigin:s.game===null?null:'fase01-demo'};if(!valid(next))throw Error('Backup Fase 01 non valido.');return next;}
+ function migrateV2(s){if(!validV2(s))throw Error('Backup Fase 02 non valido.');const next={...s,schemaVersion:3,gameOrigin:s.game===null?null:'non-determinata'};if(!valid(next))throw Error('Backup Fase 02 non valido.');return next;}
+ function clearBlockedGame(s){if(!valid(s)||s.game===null||!['fase01-demo','non-determinata'].includes(s.gameOrigin))throw Error('Nessuna partita da azzerare.');return {...s,game:null,gameOrigin:null};}
+ return {initial,valid,keys,draws,migrateV1,migrateV2,clearBlockedGame};
 })();

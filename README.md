@@ -1,32 +1,51 @@
-# TOMBOLA — Handover per Codex
+# TOMBOLA
 
-Baseline di progettazione v1.0 · 9 dicembre 2026 · Bioggio Pharma Manufacture
+**La Tombola aziendale, dalla preparazione delle cartelle alla consegna dell'ultimo premio.**
 
-Applicazione aziendale per una tombola tradizionale con cartelle cartacee, console organizzatore e tabellone pubblico. Circa 40 partecipanti, quantità di cartelle variabile. Sviluppo con Codex Cloud e repository privato `rattoscimmia-ai/TOMBOLA`; il prodotto finale resta locale e offline.
+TOMBOLA aiuta l'organizzatore a preparare l'evento, gestire le estrazioni e condividere i momenti di vincita su un tabellone pubblico. È pensata per accompagnare una Tombola tradizionale con cartelle stampate e premi scelti per l'occasione.
 
-## Stato e ripresa del lavoro
-La Fase 00 è chiusa: l'utente ha comunicato P01–P08 PASS, nessuna anomalia e approvazione formale del gate. Vedere `docs/PORTABILITY_TEST.md` e `docs/REPORT_FASE_00.md`. La Fase 01 è chiusa e formalmente approvata: l'utente ha comunicato A01–A08 PASS, nessuna anomalia e revisione tecnica indipendente favorevole; vedere `docs/COLLAUDO_FASE_01.md`. La Fase 02 non è avviata e richiede autorizzazione esplicita.
+## Scarica e inizia
 
-Consultare `AGENTS.md`, i documenti in `docs/` e gli asset prima di riprendere il lavoro. `PROMPT_CODEX_FASE_00.md` è una consegna storica, non un'istruzione per ripetere la fase.
+### [Scarica TOMBOLA.html — versione ufficiale v1.0.0](https://github.com/rattoscimmia-ai/TOMBOLA/releases/latest/download/TOMBOLA.html)
 
-## Fonti del progetto
-- `docs/PROJECT_BRIEF.md`: obiettivo, vincoli e perimetro.
-- `docs/REQUIREMENTS.md`: requisiti funzionali e logiche operative.
-- `docs/GAME_RULES.md`: regole matematiche e regole di gioco, incluse decisioni ancora da confermare.
-- `docs/DESIGN_GUIDELINES.md`: stile approvato e correzioni obbligatorie ai mockup.
-- `docs/ACCEPTANCE_CRITERIA.md`: criteri di accettazione e collaudi.
-- `docs/ROADMAP.md`: fasi, gate e deliverable.
-- `docs/DECISION_LOG.md`: decisioni approvate, proposte e punti aperti.
-- `docs/PORTABILITY_TEST.md`: scheda prova della Fase 00 sul PC aziendale.
-- `docs/COLLAUDO_FASE_01.md`: esiti comunicati e approvazione della Fase 01.
-- `docs/ARCHITECTURE.md` e `docs/REPORT_FASE_01.md`: architettura, verifiche e limiti.
-- `assets/`: logo originale e due mockup approvati come riferimento estetico, non cartelle valide da usare.
+1. Scarica il file HTML dalla release.
+2. Aprilo con doppio clic in Microsoft Edge o Google Chrome.
+3. Segui il percorso guidato per preparare l'evento e configurare i premi.
+4. Genera e stampa le cartelle: sono disposte a tutta larghezza, tre per foglio A4.
+5. Apri il tabellone pubblico e, se disponibile, spostalo sullo schermo destinato ai partecipanti.
+6. Avvia la partita dalla console dell'organizzatore.
 
-Le directory `src`, `tests` e `dist` contengono anche i sorgenti e i test della Fase 01 e la build di sviluppo `dist/TOMBOLA.html`, non utilizzabile per giocare. `dist/TOMBOLA_POC.html` è dimostrativo, non è l'applicazione definitiva.
+## Cosa puoi fare
 
-## Distribuzione attesa
-Architettura finale approvata: un solo file `dist/TOMBOLA.html` completamente autonomo, apribile con doppio clic nel browser già presente, senza installazione, rete o servizi. Qualunque incompatibilità con policy aziendali va documentata; nessuna soluzione può aggirarle o garantire compatibilità universale. Nessun cambio di architettura senza approvazione.
+- Preparare l'evento indicando partecipanti e quantità di cartelle, generate secondo le regole della Tombola tradizionale e personalizzate con logo e colori aziendali.
+- Scegliere le categorie di vincita, configurare premi, quantità disponibili e fotografie.
+- Gestire estrazioni fisiche o digitali, verificare le dichiarazioni, trattare gli ex aequo con spareggi manuali o digitali e giocare anche il Tombolino.
+- Usare una console riservata all'organizzatore e un tabellone pubblico proiettabile a schermo intero.
+- Celebrare ogni premio con animazioni, fotografie e identificativi delle cartelle premiate; la celebrazione resta visibile fino alla chiusura manuale dalla console.
+- Consultare lo storico delle partite ed esportare i dati per conservarne una copia.
 
-## Build e test di sviluppo
+## Semplice da usare
 
-`python3 src/phase01/build.py` produce `dist/TOMBOLA.html`; `node --test tests/architecture.test.cjs` esegue i test architetturali. Python e Node servono solo nello sviluppo. Dettagli in `docs/ARCHITECTURE.md` e `docs/REPORT_FASE_01.md`.
+TOMBOLA è un unico file HTML: non richiede installazione, account o server ed è progettata per funzionare offline in un browser compatibile. Per conservare i dati tra dispositivi o profili del browser, usa l'esportazione del backup.
+
+## Anteprime
+
+**Console dell'organizzatore**
+
+![Console dell'organizzatore durante una celebrazione](docs/evidenze-collaudo2/console-celebrazione.png)
+
+**Tabellone pubblico**
+
+![Tabellone pubblico a schermo intero](docs/evidenze-rifiniture/tabellone-fullscreen.png)
+
+**Celebrazione di una vincita**
+
+![Celebrazione di un premio](docs/evidenze-collaudo2/celebrazione.png)
+
+**Cartelle stampabili**
+
+![Tre cartelle a tutta larghezza su un foglio A4](docs/evidenze-rifiniture/cartelle-A4.png)
+
+---
+
+Versione ufficiale **v1.0.0** · Bioggio Pharma Manufacture
