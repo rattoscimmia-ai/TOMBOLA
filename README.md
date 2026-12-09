@@ -35,3 +35,5 @@ Architettura finale approvata: un solo file `dist/TOMBOLA.html` completamente au
 ## Prova rapida
 
 Copiare `dist/TOMBOLA.html` sul PC aziendale e aprirlo offline con doppio clic. Generare alcune cartelle, selezionarle e aprire Stampa/Salva come PDF; configurare i premi; avviare una partita e provare estrazione, verifica di una dichiarazione e tabellone pubblico. Esportare e reimportare un backup di prova. Non usare ancora per un evento senza il collaudo finale.
+
+Per il percorso di preparazione unificato, le evidenze grafiche e la checklist del secondo collaudo vedere `docs/REPORT_RESTYLING_V1.md`. Il primo collaudo non si estende automaticamente alle build successive.

@@ -32,8 +32,14 @@ Schema privato 5: per ciascuna partita archiviata conserva copia di cartelle, se
 
 Nuovo collaudo aziendale richiesto prima dell'approvazione: offline effettivo, Edge e Chrome con doppio clic, stato vuoto, cartelle/riserve/reset, backup/migrazione e ripristino, configurazione premi e modifiche non salvate, modalità digitali e fisiche, spareggi manuali/digitali inclusi più premi, recupero durante spareggio, Tombolino e caso senza cartelle ammissibili, partita completa e regressione, secondo schermo e privacy, ricollegamento, schermate e animazioni, stampa selettiva/fisica e valutazione estetica. Audio e voce non obbligatori. Nessun merge o rilascio definitivo autorizzato.
 
-## Limiti residui espliciti
+## Limiti residui al termine del primo intervento (storico)
+
+Questa sezione descrive il precedente intervento e non la revisione successiva: per lo stato corrente consultare `REPORT_RESTYLING_V1.md`.
 
 La preparazione delle cartelle e la configurazione dei premi restano in due sezioni: non è stato realizzato un unico percorso guidato di configurazione dell’evento. Il restyling ha interessato controlli, schede, tabellone, overlay e contrasto di stampa, ma non costituisce una riprogettazione integrale delle schermate e va sottoposto a valutazione estetica. La stampa fisica e la rilettura grafica di ogni singola pagina dei PDF più lunghi non sono state effettuate. La nuova build non è pronta per approvazione finale finché tali punti e il collaudo aziendale non saranno completati.
 
 SHA-256 della build generata: `b6da044ed1cabc37d1828052766c21c71b24be32cc50cf918ac31712973ad808`. SHA-256 del PoC storico: `d05459b04788bbded112acc28156378221a94d7ca2cff05431fd11a52e33e7ba`, invariato rispetto al valore atteso. Questi hash identificano i file qui generati e non il file effettivamente usato nel primo collaudo aziendale, il cui hash non è stato comunicato.
+
+## Aggiornamento del registro dopo il restyling
+
+Il successivo intervento riprende tutti gli undici punti con il percorso di preparazione a sei passaggi, schede premi riorganizzate, console compatta, tabellone e celebrazioni riprogettati, anteprima e cartelle stampabili coordinate. Per verifiche, limiti e checklist correnti consultare `REPORT_RESTYLING_V1.md`. Le conferme rimangono native del browser e l'approvazione estetica è riservata all'utente.

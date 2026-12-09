@@ -11,3 +11,7 @@
 ## Intervento post-collaudo della candidata
 
 Il primo collaudo pratico della baseline `1ba398b0ecec779ec8981363e3291accdb66765a` è stato comunicato come complessivamente positivo nel perimetro descritto in `POST_COLLAUDO_V1.md`, con richieste di correzione e nuove regole. L'intervento successivo è in corso sulla PR #3; la build precedente indicata sopra è storica. La nuova build non è stata ancora approvata né collaudata sul PC aziendale. Sono ancora richiesti il secondo collaudo, le approvazioni estetiche e la revisione. Nessun merge autorizzato.
+
+## Restyling successivo
+
+La preparazione in sei passaggi e la revisione grafica della candidata sono documentate in `REPORT_RESTYLING_V1.md`. Il primo collaudo comunicato resta riferito alla baseline precedente; la nuova build richiede il secondo collaudo e l'approvazione estetica e funzionale dell'utente. Nessun merge o rilascio definitivo autorizzato.
