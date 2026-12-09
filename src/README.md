@@ -1,0 +1,1 @@
+Sorgenti del solo PoC fase 00. Da questa cartella progetto: `python3 src/build.py`. Python serve soltanto per la build sul computer di sviluppo; il file `dist/TOMBOLA_POC.html` non richiede Python né altri file a runtime.
