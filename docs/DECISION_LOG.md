@@ -88,4 +88,4 @@ L'utente ha confermato che le rifiniture GFX-01, GFX-02, UI-01 e UI-02 funzionan
 
 - Il dizionario ufficiale fornito dal proprietario è incorporato nell’HTML. Il tabellone deriva il testo dal numero nello snapshot corrente.
 - Le due preferenze si applicano con il comando esistente **Salva visualizzazione**. Il backup v5 accetta i nuovi campi facoltativi, con valore predefinito attivo. La whitelist del protocollo pubblico passa alla versione 5.
-- La candidata attende la revisione e il collaudo del proprietario. L’approvazione della v1.0.0 riguarda la build indicata nella sezione precedente.
+- Il 10 dicembre 2026 il proprietario ha comunicato 11/11 verifiche manuali superate su Windows per il commit `34fc7110106fd91bf5904305cb93fcec1a7802da` e ha autorizzato il merge della PR #4 e la release ufficiale v1.1.0. Gli esiti comunicati sono nel [rapporto di collaudo](COLLAUDO_SMORFIA.md).

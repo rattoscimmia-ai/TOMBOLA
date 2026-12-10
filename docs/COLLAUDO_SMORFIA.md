@@ -1,6 +1,9 @@
 # Collaudo della Smorfia napoletana
 
-Candidata basata su `main` alla revisione `78ba89d`, in attesa del collaudo del proprietario. Il file portabile è [dist/TOMBOLA.html](../dist/TOMBOLA.html). SHA-256 `c1925408c86a974b384795976358485f450dddf21ec4498cf8d13f5589ef257e`.
+Il proprietario del progetto ha eseguito e approvato il collaudo sul PC aziendale Windows il **10 dicembre 2026**. Ha comunicato 11 verifiche su 11 superate e ha autorizzato il merge della PR #4 e il rilascio di TOMBOLA v1.1.0.
+
+- Commit collaudato `34fc7110106fd91bf5904305cb93fcec1a7802da`, SHA-256 del file provato `c1925408c86a974b384795976358485f450dddf21ec4498cf8d13f5589ef257e`.
+- [HTML di rilascio](../dist/TOMBOLA.html), SHA-256 `f20972cdaf7c7ffefe2af1612e5faabb84f1a776be64aac5cc2987088f681d0a`. La sola variazione dell’HTML rispetto al file collaudato è la dicitura «Versione ufficiale v1.1.0».
 
 ## Uso
 
@@ -18,7 +21,9 @@ In **Impostazioni → Visualizzazione e animazioni**, **Mostra la Smorfia napole
 
 Il collaudo della Smorfia ha eseguito l’HTML incorporato su `about:blank` in due finestre. Il browser Cloud blocca `file://`, quindi la persistenza locale durante il refresh della console è stata simulata. L’export con download e il ripristino con selezione del file hanno usato i controlli dell’applicazione. L’ingresso in fullscreen è stato verificato tramite `document.fullscreenElement` e l’uscita tramite l’API del browser.
 
-I backup esportati con le due nuove preferenze richiedono la candidata o una versione successiva.
+Prima del merge, sulla build di rilascio sono stati ripetuti i 44 test automatici, i 15 script browser di regressione, il test browser della Smorfia e i 36 casi grafici. Tutti hanno superato la verifica. Il test di architettura ha superato la ripetizione dopo l’aggiornamento dell’asserzione che attendeva la scritta della candidata. La prova diretta del PoC è rimasta bloccata dalla policy Chromium su `file://`.
+
+I backup esportati con le due nuove preferenze richiedono TOMBOLA v1.1.0 o una versione successiva.
 
 ## Screenshot
 
@@ -35,9 +40,22 @@ I backup esportati con le due nuove preferenze richiedono la candidata o una ver
 - Test Smorfia in `tests/smorfia.test.cjs` e `tests/smorfia_browser.cjs`. Aspettative di regressione aggiornate in `tests/architecture.test.cjs`, `tests/cards.test.cjs` e `tests/backup_baseline_browser.cjs`.
 - Documentazione e prove in `docs/ARCHITECTURE.md`, `docs/DECISION_LOG.md`, `docs/REQUIREMENTS.md`, `docs/STATUS.md`, questo report, `docs/evidenze-smorfia/` e `tests/README.md`.
 
-## Collaudo del proprietario
+## Collaudo manuale del proprietario
 
-1. Copiare la candidata in una cartella di prova e aprirla con doppio clic su Edge o Chrome su Windows. Provare senza rete e aprire il tabellone sullo schermo di proiezione.
-2. Estrarre 17, 25, 30 e 43 in modalità fisica. Controllare la leggibilità dalla sala, il ritorno a capo e l’assenza di parentesi vuote per 25. Verificare ingresso a schermo intero e uscita con Esc.
-3. Salvare le quattro combinazioni delle opzioni con il tabellone aperto. Verificare che la traduzione conservi la scelta anche dopo aver disattivato e riattivato la Smorfia.
-4. Aggiornare la console, riaprire il tabellone e verificare le preferenze. Ripristinare un backup di prova precedente e verificare che le due opzioni si attivino.
+Esiti comunicati dal proprietario il 10 dicembre 2026 per il commit indicato sopra.
+
+| Verifica su Windows | Esito |
+|---|---|
+| Apertura del file HTML locale e collegamento del tabellone pubblico | PASS |
+| Visualizzazione del numero 17 | PASS |
+| Visualizzazione del numero 42 | PASS |
+| Leggibilità della traduzione lunga del numero 30 | PASS |
+| Visualizzazione del numero 25 senza traduzione | PASS |
+| Annullamento dell’ultima estrazione | PASS |
+| Disattivazione della traduzione italiana | PASS |
+| Disattivazione della Smorfia napoletana | PASS |
+| Riattivazione delle impostazioni e visualizzazione a schermo intero | PASS |
+| Corretta visualizzazione delle celebrazioni | PASS |
+| Persistenza delle impostazioni dopo chiusura e riapertura del programma | PASS |
+
+Il collaudo su Windows ha verificato l’apertura reale da file locale, la sincronizzazione tra le due finestre, lo schermo intero e la persistenza. In Chromium Cloud le verifiche automatiche da `file://` restano soggette al blocco indicato sopra.
