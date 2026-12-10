@@ -30,6 +30,8 @@
 - Stato autorevole nella console; tabellone passivo, riceve soltanto informazioni pubbliche. Sincronizzare avvio, estrazioni, annullamenti, pausa, premi confermati, nuova partita. Niente dati riservati nel payload pubblico.
 - Apertura/riapertura a partita in corso con snapshot completo; aggiornamenti ordinati, handshake, stato connessione, gestione chiusura accidentale e popup bloccati. La console continua a funzionare anche senza proiettore. Ripristino dopo refresh se supportato.
 
+- Sotto l’ultimo estratto, mostrare la denominazione della Smorfia e la traduzione italiana quando disponibile. Entrambe le preferenze sono attive inizialmente e si salvano in **Impostazioni → Visualizzazione e animazioni**. Disattivare la Smorfia nasconde entrambe le diciture e conserva la preferenza per la traduzione.
+
 ## RF-06 Persistenza e storico
 - Salvataggio automatico dopo ogni modifica significativa (estrazione, undo, premio, set cartelle, impostazioni, nuova partita) se il browser lo consente. Segnalare errori e modalità non persistente, senza far credere che il salvataggio sia riuscito.
 - Export/import backup JSON versionato che includa set, cartelle attive, stato partita, premi, storico, impostazioni e risorse locali necessarie. Validazione prima di importare; rifiutare corruzioni e incoerenze, evitare perdita accidentale dello stato corrente. Non richiedere collegamenti esterni.
