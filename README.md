@@ -6,7 +6,7 @@ TOMBOLA aiuta l'organizzatore a preparare l'evento, gestire le estrazioni e cond
 
 ## Scarica e inizia
 
-### [Scarica TOMBOLA.html — versione ufficiale v1.0.0](https://github.com/rattoscimmia-ai/TOMBOLA/releases/latest/download/TOMBOLA.html)
+### [Scarica TOMBOLA.html — versione ufficiale v1.1.0](https://github.com/rattoscimmia-ai/TOMBOLA/releases/latest/download/TOMBOLA.html)
 
 1. Scarica il file HTML dalla release.
 2. Aprilo con doppio clic in Microsoft Edge o Google Chrome.
@@ -21,6 +21,7 @@ TOMBOLA aiuta l'organizzatore a preparare l'evento, gestire le estrazioni e cond
 - Scegliere le categorie di vincita, configurare premi, quantità disponibili e fotografie.
 - Gestire estrazioni fisiche o digitali, verificare le dichiarazioni, trattare gli ex aequo con spareggi manuali o digitali e giocare anche il Tombolino.
 - Usare una console riservata all'organizzatore e un tabellone pubblico proiettabile a schermo intero.
+- Mostrare la Smorfia napoletana per l’ultimo numero estratto, con traduzione italiana facoltativa.
 - Celebrare ogni premio con animazioni, fotografie e identificativi delle cartelle premiate; la celebrazione resta visibile fino alla chiusura manuale dalla console.
 - Consultare lo storico delle partite ed esportare i dati per conservarne una copia.
 
@@ -36,7 +37,7 @@ TOMBOLA è un unico file HTML: non richiede installazione, account o server ed �
 
 **Tabellone pubblico**
 
-![Tabellone pubblico a schermo intero](docs/evidenze-rifiniture/tabellone-fullscreen.png)
+![Tabellone a schermo intero con denominazione napoletana e traduzione italiana del numero 17](docs/evidenze-smorfia/1920x1080-schermo-intero-17.png)
 
 **Celebrazione di una vincita**
 
@@ -48,4 +49,4 @@ TOMBOLA è un unico file HTML: non richiede installazione, account o server ed �
 
 ---
 
-Versione ufficiale **v1.0.0** · Bioggio Pharma Manufacture
+Versione ufficiale **v1.1.0** · Bioggio Pharma Manufacture · [Cronologia delle modifiche](CHANGELOG.md)

@@ -83,3 +83,9 @@ La stampa passa a tre cartelle A4 verticali, in una colonna a tutta larghezza; l
 ## Approvazione definitiva e versione ufficiale v1.0.0
 
 L'utente ha confermato che le rifiniture GFX-01, GFX-02, UI-01 e UI-02 funzionano come richiesto e ha approvato definitivamente il risultato funzionale e grafico complessivo. Ha autorizzato esplicitamente il merge della PR #3 e la pubblicazione della release stabile v1.0.0 nel repository privato. La build approvata è `dist/TOMBOLA.html` al commit `e347fbe955e231c52e0fc91efc0d237814641449`; i successivi aggiornamenti di chiusura non cambiano la build. Nessuna conferma specifica di stampa fisica, proiezione o funzionamento offline è stata comunicata per l'ultima build.
+
+## Scelte tecniche per l’integrazione della Smorfia napoletana
+
+- Il dizionario ufficiale fornito dal proprietario è incorporato nell’HTML. Il tabellone deriva il testo dal numero nello snapshot corrente.
+- Le due preferenze si applicano con il comando esistente **Salva visualizzazione**. Il backup v5 accetta i nuovi campi facoltativi, con valore predefinito attivo. La whitelist del protocollo pubblico passa alla versione 5.
+- Il 10 dicembre 2026 il proprietario ha comunicato 11/11 verifiche manuali superate su Windows per il commit `34fc7110106fd91bf5904305cb93fcec1a7802da` e ha autorizzato il merge della PR #4 e la release ufficiale v1.1.0. Gli esiti comunicati sono nel [rapporto di collaudo](COLLAUDO_SMORFIA.md).

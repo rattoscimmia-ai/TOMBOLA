@@ -2,6 +2,12 @@
 
 Stato: Fase 01 chiusa e formalmente approvata dall'utente dopo A01–A08 PASS e revisione tecnica indipendente favorevole, come comunicato in `COLLAUDO_FASE_01.md`. `dist/TOMBOLA.html` è una build di sviluppo, non è utilizzabile per giocare. `dist/TOMBOLA_POC.html` rimane il riferimento storico della Fase 00. La build finale resta un solo HTML autonomo, offline, da aprire con doppio clic su Edge/Chrome Windows, senza server, installazioni o IT.
 
+## Smorfia napoletana
+
+Il tabellone recupera il testo dell’ultimo numero da `src/phase03/smorfia.js`, incorporato nella build con la tabella ufficiale di TOMBOLA. La fonte del numero è l’ultimo elemento di `draws` nello snapshot pubblico.
+
+Il protocollo pubblico v5 invia in `presentation` i booleani `reducedMotion`, `showSmorfia` e `showSmorfiaTranslation`. Console e tabellone si aprono dallo stesso HTML. Il backup resta in versione 5 e accetta i due nuovi campi facoltativi. Il decoder completa ciascun campo assente con `true`. Le migrazioni dei backup v1–v4 applicano gli stessi valori iniziali.
+
 ## Aggiornamento Fase 03
 
 La build candidata aggiunge motore puro `src/phase03/game.js`, presentazione/print/audio e modello versione 4. I backup v1/v2/v3 validi vengono migrati esplicitamente; backup v4 includono sessione, premi, immagini e storico. Import ed export hanno limite comune di 20.000.000 byte; foto locali fino a 1.000.000 byte, per limitare le dimensioni. Gli stati oltre il limite non sono applicati. I precedenti paragrafi descrivono le fasi storiche.

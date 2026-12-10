@@ -3,7 +3,7 @@
 ## Autorità e perimetro
 - Leggere README, tutti i documenti in `docs/` e i riferimenti grafici prima di implementare.
 - `docs/DECISION_LOG.md` distingue decisioni approvate (vincolanti) da proposte e punti da confermare. In caso di conflitto, prevalgono i vincoli di portabilità e le decisioni approvate più recenti. Non inventare approvazioni.
-- Sviluppo autorizzato con Codex Cloud e repository GitHub privato `rattoscimmia-ai/TOMBOLA`; il precedente divieto di GitHub e Cloud per la gestione del progetto è superato. Usare il repository privato per sorgenti, documentazione e asset del progetto; non caricare dati di gioco o personali né usare telemetria. Non pubblicare il repository o gli asset e non effettuare merge senza autorizzazione esplicita.
+- Sviluppo autorizzato con Codex Cloud e repository GitHub pubblico `rattoscimmia-ai/TOMBOLA`. Il precedente divieto di GitHub e Cloud per la gestione del progetto è superato. Usare il repository pubblico per sorgenti, documentazione e asset del progetto destinati alla pubblicazione. Non caricare dati di gioco o personali né usare telemetria. Non effettuare merge senza autorizzazione esplicita.
 - Fase 00 chiusa: P01–P08 PASS e gate approvato dall'utente, come da comunicazione registrata in `docs/PORTABILITY_TEST.md`. Non inventare dettagli dei test. La Fase 01 è chiusa e formalmente approvata dall'utente sulla base degli esiti A01–A08 PASS comunicati; vedere `docs/COLLAUDO_FASE_01.md`. La Fase 02 è chiusa e approvata; la Fase 03 completa è autorizzata secondo la roadmap semplificata. La Fase 03 e il risultato funzionale e grafico sono stati approvati dall’utente, che ha autorizzato il merge e la release v1.0.0.
 
 ## Vincoli tecnici non negoziabili

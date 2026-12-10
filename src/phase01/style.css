@@ -21,3 +21,25 @@
 .ticket-grid{flex:1;min-height:0;grid-template-rows:repeat(3,minmax(0,1fr));border:1.3px solid #506658;background:#fff}.ticket-grid span{display:grid;place-items:center;line-height:1;border-color:#9aa99d;font-size:25pt;color:#111;background:#fff}.ticket-grid span.empty{background:#dce8bd}.ticket-grid span.filled{background:#fff}.ticket-grid span:last-child{border-right:0}.ticket-grid,.ticket-grid span{print-color-adjust:exact;-webkit-print-color-adjust:exact}
 #card-detail{border:1px solid #bdcf8d;border-left:8px solid #c2d42c;background:#edf4d2;max-width:min(100%,760px)}.preview-brand{background:#e0e8da;padding:9px 12px;border-bottom:2px solid #b5ca27}.preview-brand h3{color:#284b38;font-weight:700}.ticket-preview{width:min(100%,690px);grid-template-columns:repeat(9,minmax(0,1fr));border-color:#506658}.ticket-preview span{min-height:3rem;font-size:1.35rem;background:white}.ticket-preview span.empty{background:#dce8bd}
 .board-mode #board-content{padding-top:0}.board-mode #fullscreen{top:.8vh;right:3vw;z-index:25}.board-mode:not(.board-fullscreen) #board-content{padding-top:3.5vh}.board-fullscreen #fullscreen{display:none!important}
+
+.smorfia-name,.smorfia-translation {
+ flex:none;
+ max-width:100%;
+ text-align:center;
+ overflow-wrap:anywhere;
+ text-wrap:balance;
+}
+.smorfia-name {
+ font:400 clamp(1rem,min(2.25vw,4vh),2.65rem)/1.1 Georgia,serif;
+ color:#f3f7df;
+ margin:.2vh 0;
+}
+.smorfia-translation {
+ font-size:clamp(.85rem,min(1.3vw,2.35vh),1.5rem);
+ line-height:1.25;
+ color:#dce8d9;
+ margin:.35vh 0;
+}
+.settings-group label:has(input:disabled) {
+ opacity:.55;
+}
